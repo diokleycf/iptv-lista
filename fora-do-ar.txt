@@ -1,0 +1,370 @@
+Falharam em 05/12/2026 00:33:
+
+# CONFIRMADOS (falharam 2 rodadas seguidas -> REMOVIDOS)
+A&E Latin America Brazil	http://79.127.238.228:14551	iptv-org
+ABC News Live 1	https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8	int-Estados Unidos
+Adrenalina Pura TV Brazil	https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8	iptv-org
+AgroBrasil TV	http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8	freetv
+AgroBrasil TV (720p)	http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8	iptv-org
+AgroCanal	http://170.83.49.66:8083/AGROCANALHD/index.m3u8	iptv-org
+AgroMais	http://45.177.114.115/agromais/index.m3u8	iptv-org
+Alpha Channel	https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8	iptv-org
+AMC Latin America Brazil	http://170.83.49.66:8083/AMCHD/index.m3u8	iptv-org
+Avatar: A lenda de Aang	https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8	iptv-org
+BBC News UK	http://45.153.96.44:8001	int-Reino Unido
+BET Pluto TV BR	https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8	iptv-org
+Blits TV	https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8	saimo
+BM&C News	https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8	iptv-org
+Bob Esponja Calca Quadrada	https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8	iptv-org
+Box Kids TV	http://170.83.49.66:8083/BOXKIDSHD/index.m3u8	iptv-org
+BR8 TV	https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8	iptv-org
+Cabo Frio TV	https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8	iptv-org
+Canal do Inter (720p)	https://video01.soultv.com.br/internacional/internacional/playlist.m3u8	iptv-org
+CANAL GOAT 01	http://governosptx.org:80/3llohwk4g9/kwf099q30o/275100.ts	ramys
+CANAL GOAT 02	http://governosptx.org:80/3llohwk4g9/kwf099q30o/289540.ts	ramys
+CANAL GOAT 03	http://governosptx.org:80/3llohwk4g9/kwf099q30o/289541.ts	ramys
+Canal Libras	https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8	iptv-org
+Canal Ricos	https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8	iptv-org
+CAZÉ TV	http://governosptx.org:80/3llohwk4g9/kwf099q30o/227520.ts	ramys
+CBS News 24/7	https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8	int-Estados Unidos
+Cine Terror BR	https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8	iptv-org
+Cinturao Verde	https://play.redecinturaoverde.com.br/playlist.m3u8	iptv-com
+CNN International	https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8	int-Estados Unidos
+Comedy Central Pluto TV BR	https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8	iptv-org
+Cultura Para	http://170.84.165.204/CANAL_21_HD/index.m3u8	iptv-org
+DAZN	http://governosptx.org:80/3llohwk4g9/kwf099q30o/54928.ts	ramys
+Detetives Medicos	https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8	iptv-org
+DISCOVERY HOME & HEALT	http://governosptx.org:80/3llohwk4g9/kwf099q30o/93902.ts	ramys
+DISCOVERY TLC FHD	http://governosptx.org:80/3llohwk4g9/kwf099q30o/91400.ts	ramys
+E!	https://video49.mais.uol.com.br/live/4503.mpd	saimo
+Elemental Channel	https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8	iptv-org
+Euronews French	https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8	int-França
+Euronews German	https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8	int-Alemanha
+Euronews Portuguese	https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8	int-Portugal
+FailArmy Brazil	https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8	iptv-org
+FIFA+ Portuguese	https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8	iptv-org
+Filmes Suspense	https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8	iptv-org
+FOOD NETWOORK	http://governosptx.org:80/3llohwk4g9/kwf099q30o/13522.ts	ramys
+Fora Tedio TV	https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8	iptv-org
+Fox News International	http://103.253.74.210:7070/stream/124/index.m3u8	int-Estados Unidos
+France 24	https://freem3u.xyz/api/live/play.m3u8?vid=10007	int-França
+Ghost TV (712p)	https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8	iptv-org
+Gloob Web	https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8	iptv-org
+HBO Xtreme	https://live.lixe.net/hls/g3/HBO%20XTREME%20UHD%20TV/index.m3u8	saimo
+History (Brazil)	http://45.177.114.114/HISTORY/index.m3u8	iptv-org
+History 2 Latin America Brazil	http://45.177.114.114/HISTORY_2/index.m3u8	iptv-org
+Jornada nas Estrelas: Deep Space Nine	https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8	iptv-org
+MBC Brasil TV	https://play.mbcbrasil.tv.br/playlist.m3u8	iptv-com
+MCM Pop	http://176.65.153.78:8201/play/a070/index.m3u8	iptv-org
+MKK Web TV (720p)	https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8	iptv-org
+MTV Are you the One?	https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8	iptv-org
+MTV Biggest Pop BR	https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8	iptv-org
+MTV Catfish BR	https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8	iptv-org
+MTV Classic BR	https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8	iptv-org
+MTV Com o Ex	https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8	iptv-org
+MTV Dating	https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8	iptv-org
+MTV Drag	https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8	iptv-org
+MTV Jovens e Maes	https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8	iptv-org
+MTV Pluto TV BR	https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8	iptv-org
+MTV Reality	https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8	iptv-org
+MTV Rocks	https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8	iptv-org
+MTV Shore	https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8	iptv-org
+Music Box Brazil	http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8	iptv-org
+Nick Jr. Club (United States) BR	https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8	iptv-org
+Nickelodeon Classico	https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8	iptv-org
+Nickelodeon Teen	https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8	iptv-org
+Nickelodeon Toons	https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8	iptv-org
+NOSSO FUTEBOL 01	http://governosptx.org:80/3llohwk4g9/kwf099q30o/227505.ts	ramys
+NOVELAS GLOBOPLAY	http://governosptx.org:80/3llohwk4g9/kwf099q30o/9215.ts	ramys
+O Reino Infantil	https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8	iptv-org
+Oggy e as Baratas Tontas	https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8	iptv-org
+Pluto TV Aliens	https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8	iptv-org
+Pluto TV Animais	https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8	iptv-org
+Pluto TV Anime Acao	https://jmp2.uk/plu-604b79c558393100078faeef.m3u8	iptv-org
+Pluto TV Anime BR	https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8	iptv-org
+Pluto TV Bang Bang	https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8	iptv-org
+Pluto TV Canal UOL	https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8	iptv-org
+Pluto TV Cine Classicos	https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8	iptv-org
+Pluto TV Cine Comedia (United States) BR	https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8	iptv-org
+Pluto TV Cine Comedia Romantica	https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8	iptv-org
+Pluto TV Cine Crime	https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8	iptv-org
+Pluto TV Cine Drama	https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8	iptv-org
+Pluto TV Cine Familia	https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8	iptv-org
+Pluto TV Cine Inspiracao	https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8	iptv-org
+Pluto TV Cine Romance	https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8	iptv-org
+Pluto TV Cine Sucessos	https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8	iptv-org
+Pluto TV Cozinha	https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8	iptv-org
+Pluto TV Desenhos Classicos	https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8	iptv-org
+Pluto TV Esportes	https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8	iptv-org
+Pluto TV Ficcao Cientifica	https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8	iptv-org
+Pluto TV Filmes Acao	https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8	iptv-org
+Pluto TV Filmes Aventura	https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8	iptv-org
+Pluto TV Filmes de Luta	https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8	iptv-org
+Pluto TV Filmes Nacionais	https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8	iptv-org
+Pluto TV Historia (United States)	https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8	iptv-org
+Pluto TV Investigacao	https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8	iptv-org
+Pluto TV Junior	https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8	iptv-org
+Pluto TV KFOOD	https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8	iptv-org
+Pluto TV Kids	https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8	iptv-org
+Pluto TV Kids Club	https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8	iptv-org
+Pluto TV Misterios	https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8	iptv-org
+Pluto TV Natureza	https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8	iptv-org
+Pluto TV Negocio Fechado	https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8	iptv-org
+Pluto TV Netmovies	https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8	iptv-org
+Pluto TV Novelas BR	https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8	iptv-org
+Pluto TV Paisagens por Stingray	https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8	iptv-org
+Pluto TV Policial	https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8	iptv-org
+Pluto TV Record News	https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8	iptv-org
+Pluto TV Retro	https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8	iptv-org
+Pluto TV Series Acao	https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8	iptv-org
+Pluto TV Series Comedia	https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8	iptv-org
+Pluto TV Series Criminais	https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8	iptv-org
+Pluto TV Series Drama	https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8	iptv-org
+Pluto TV Series Novelescas	https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8	iptv-org
+Pluto TV Series Sci-Fi	https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8	iptv-org
+Pluto TV Shows por Stingray	https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8	iptv-org
+Pluto TV Terror Trash	https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8	iptv-org
+Pluto TV Turbo	https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8	iptv-org
+Pluto TV Viagens	https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8	iptv-org
+Pluto TV Vida Real	https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8	iptv-org
+Premiere 8	https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/2s8gkqz2id/out/v1/41da2546a9a34238b8615d3beb4ee600/cenc.mpd	saimo
+PREMIERE 8 FHD MOSAICO	http://governosptx.org:80/3llohwk4g9/kwf099q30o/30063.ts	ramys
+Rai News 24	https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8	int-Itália
+RCTV Brasil	https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8	iptv-org
+RECORD MINAS	http://governosptx.org:80/3llohwk4g9/kwf099q30o/9055.ts	ramys
+Record RS (720p)	https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8	iptv-org
+RecordTV Belem (720p)	https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8	iptv-org
+RecordTV Brasilia (720p)	https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8	iptv-org
+RecordTV Goias (720p)	https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8	iptv-org
+RecordTV Interior SP	http://200.77.176.130:8000/udp/224.0.0.4:49152	iptv-org
+RecordTV Itapoan (720p)	https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8	iptv-org
+RecordTV Rio (720p)	https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8	iptv-org
+RecordTV Sao Paulo (720p)	https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8	iptv-org
+Rede CNT Salvador	http://168.205.87.198:8555/live/1368/123456/150.m3u8	iptv-org
+Rede Globo	https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq	iptv-org
+Rede TV! Mais	https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8	iptv-org
+Retro Cartoon	https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8	iptv-org
+SBT ARATU BAHIA	http://governosptx.org:80/3llohwk4g9/kwf099q30o/108770.ts	ramys
+SBT Cuiaba (818p)	https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8	iptv-org
+SBT Kids (1080p)	https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8	iptv-org
+SBT PARANA	http://governosptx.org:80/3llohwk4g9/kwf099q30o/88432.ts	ramys
+SBT Rondonopolis	https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8	iptv-org
+SBT Ⓨ	https://www.youtube.com/watch?v=ABVQXgr2LW4	freetv
+Sertao TV	http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8	iptv-org
+Show do Milhao (1080p)	https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8	iptv-org
+SIC Noticias (1080p)	https://sicnot.live.impresa.pt/sicnot.m3u8	int-Portugal
+Smithsonian Channel Pluto TV	https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8	iptv-org
+Sony Movies (Brazil)	http://45.177.114.115/SONY_MOVIES/index.m3u8	iptv-org
+SPORTV 4	http://governosptx.org:80/3llohwk4g9/kwf099q30o/570369.ts	ramys
+The Pet Collective Brazil	https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8	iptv-org
+TikTok Radio Brasil	https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529	iptv-org
+Turma da Monica	https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8	iptv-org
+TV 3 Curitiba	https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8	iptv-org
+TV A Folha	https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8	iptv-org
+TV Bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8	iptv-org
+TV Birigui (640p)	https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8	iptv-org
+TV CAJUI WEB	https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8	iptv-org
+TV Destak	http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8	iptv-org
+TV Diario Macapa (1080p)	https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8	iptv-org
+TV Difusora Leste	https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8	iptv-org
+TV Digital Birigui (640p)	http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8	iptv-org
+TV Empire	https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8	iptv-org
+TV Encontro das Aguas	https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8	iptv-org
+TV Fronteira (480i)	https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8	iptv-org
+TV Futuro	https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8	iptv-org
+TV Grao Para	https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8	iptv-org
+TV Ra Tim Bum	http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8	iptv-org
+TV Sul de Minas	https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8	iptv-com
+TV Thathi (720p)	https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8	iptv-org
+TV5Monde Info	http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0	int-França
+TVC-Rio	https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8	iptv-org
+TVMatic Comedy	http://cdn.tvmatic.net/comedy.m3u8	iptv-org
+TVMatic Fight	http://cdn.tvmatic.net/fight.m3u8	iptv-org
+USA Network	https://d3-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/usa/index.m3u8	saimo
+VRT Channel	https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8	iptv-org
+ZOOMOO	http://governosptx.org:80/3llohwk4g9/kwf099q30o/9230.ts	ramys
+
+# SUSPEITOS (falharam 1 rodada -> mantidos; saem se falharem de novo)
+24H Animes	https://live.lixe.net/hls/g3/ANIME%20TV%20TV/index.m3u8	saimo
+24H Dragon Ball	https://live.lixe.net/hls/g3/Dragon%20Ball%20TV/index.m3u8	saimo
+24H Dragon Ball Super	https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8	saimo
+24H Dragon Ball Z	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/09d5adab15d584d24b097029ae96661a/error.txt	saimo
+24H Game of Thrones	https://live.lixe.net/hls/g3/Game%20of%20Thrones%20TV/index.m3u8	saimo
+24H Harry Potter	https://live.lixe.net/hls/g3/Harry%20Potter%20TV/index.m3u8	saimo
+24H Todas as Flores	https://live.lixe.net/hls/g3/Todas%20as%20Flores%20TV/index.m3u8	saimo
+24H Top Movies 2025	https://live.lixe.net/hls/g3/TOP%20MOVIES%202025%20TV/index.m3u8	saimo
+24H Velozes e Furiosos	https://live.lixe.net/hls/g3/The%20Fast%20and%20the%20Furious%20TV/index.m3u8	saimo
+24H Vencedores do Oscar	https://live.lixe.net/hls/g3/WINNERS%20OF%20OSCAR%20TV/index.m3u8	saimo
+24H Vikings	https://live.lixe.net/hls/g3/Vikings%20TV/index.m3u8	saimo
+A Fazenda 18 Mosaico	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%20MOSAICO%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 1	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%201%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 2	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%202%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 3	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%203%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 4	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%204%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 5	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%205%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 6	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%206%20TV/index.m3u8	saimo
+A&E	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/565cb635203e25d8c2d0fa94ef1c5b69/error.txt	saimo
+Agro+	https://live.lixe.net/hls/g3/AgroMais%20TV/index.m3u8	saimo
+Amazon Prime Video 01	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/036ae8e3e2800d243cdf95bdfea66de2/error.txt	saimo
+Amazon Prime Video 02	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo02/index.m3u8	saimo
+Amazon Prime Video 03	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo03/index.m3u8	saimo
+Amazon Prime Video 04	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/amazonprimevideo04/index.m3u8	saimo
+AMC	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/3fd27f527f83e7efc061941248de0aae/error.txt	saimo
+Animal Planet	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/9ef133f7d2be22e22967a43b70f4a984/error.txt	saimo
+Apple TV 01	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/appletv01/index.m3u8	saimo
+Band	https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8	saimo
+Band Amazonas	https://live.lixe.net/hls/g3/BAND%20MANAUS%20TV/index.m3u8	saimo
+Band Bahia	https://live.lixe.net/hls/g3/BAND%20BAHIA%20TV/index.m3u8	saimo
+Band Campinas	https://live.lixe.net/hls/g3/Band%20Campinas%20TV/index.m3u8	saimo
+Band MG	https://live.lixe.net/hls/g3/Band%20MG%20HD%20TV/index.m3u8	saimo
+Band News	https://eitvplay.appmembers.com.br/event31/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ	saimo
+Band Presidente Prudente	https://live.lixe.net/hls/g3/Band%20Pres.%20Prudente%20TV/index.m3u8	saimo
+Band RN	https://live.lixe.net/hls/g3/BAND%20NATAL%20HD%20TV/index.m3u8	saimo
+Band RS	https://live.lixe.net/hls/g3/BAND%20PORTO%20ALEGRE%20TV/index.m3u8	saimo
+Band Tribuna Recife	https://live.lixe.net/hls/g3/BAND%20TV%20TRIBUNA%20RECIFE%20TV/index.m3u8	saimo
+BIS	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/18c1a1001e535a7ad6fbc22c5c8628f2/error.txt	saimo
+Bloomberg	https://live.lixe.net/hls/g3/BLOOMBERG%20TV/index.m3u8	saimo
+Canal 11	https://live.lixe.net/hls/g3/Canal%2011%20PT%20TV/index.m3u8	saimo
+Canal Brasil	https://live.lixe.net/hls/g3/CANAL%20BRASIL%20HD%2B%20TV/index.m3u8	saimo
+Canal OFF	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/6ed61b6e65113c1f35a3db554267e51e/error.txt	saimo
+Cinemax	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/1c94da9c574c9a336af55537dfb02c3c/error.txt	saimo
+Curta	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/c27568d247c873d959b47514e3dc2d04/error.txt	saimo
+DAZN 2	https://live.lixe.net/hls/g3/DAZN%202%20TV/index.m3u8	saimo
+Discovery Channel	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/87c01742eed646c154ddccd285d410cc/error.txt	saimo
+DISCOVERY CHANNEL FHD*	http://governosptx.org:80/3llohwk4g9/kwf099q30o/131176.ts	ramys
+Discovery ID	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/4a9272897489f546551ca9d5f1fa63c0/error.txt	saimo
+Disney Cartoon	https://live.lixe.net/hls/g3/Disney%20Cartoon%20TV/index.m3u8	saimo
+Dog TV	https://live.lixe.net/hls/g3/DOG%20HD%20TV/index.m3u8	saimo
+DreamWorks	https://live.lixe.net/hls/g3/Dreamworks%20TV/index.m3u8	saimo
+Esports TV	https://live.lixe.net/hls/g3/Esports%20HD%20TV/index.m3u8	saimo
+Eurosport 1	https://live.lixe.net/hls/g3/EUROSPORT%201%20TV/index.m3u8	saimo
+Eurosport 2	https://live.lixe.net/hls/g3/EUROSPORT%202%20TV/index.m3u8	saimo
+Fashion TV	https://live.lixe.net/hls/g6/Fashion%20TV%20TV/index.m3u8	saimo
+Film & Arts	https://live.lixe.net/hls/g3/Film%20%26%20Arts%20HD%20TV/index.m3u8	saimo
+Fórmula 1	https://live.lixe.net/hls/g3/Formula1(F1)%20TV/index.m3u8	saimo
+Globo AM	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/9fee8856aaf4167434354f916a4cf9f0/error.txt	saimo
+Globo Bahia Salvador	https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%2B%20TV/index.m3u8	saimo
+Globo DF	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/8633a4a3ea5d45918745b752d369265e/error.txt	saimo
+Globo EPTV Campinas	https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8	saimo
+Globo EPTV Central São Carlos	https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8	saimo
+Globo EPTV Ribeirão Preto	https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8	saimo
+Globo ES	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/ab58414930b545a92b01e205ec8f7bef/error.txt	saimo
+Globo GO	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/73f5cce9a2ec9b86e89ec92ba82906e0/error.txt	saimo
+Globo Inter TV Alto Litoral	https://live.lixe.net/hls/g3/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8	saimo
+Globo Inter TV Cabugi Natal	https://live.lixe.net/hls/g3/GLOBO%20NATAL%20HD%20TV/index.m3u8	saimo
+Globo Inter TV Costa Branca RN	https://live.lixe.net/hls/g3/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8	saimo
+Globo Inter TV Serra Mar	https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8	saimo
+Globo MG	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/5ef18de9b3ed672dc9d1c1abc5d8be6f/error.txt	saimo
+Globo MG Inter TV Grande Minas	https://live.lixe.net/hls/g3/InterTv%20Grande%20Minas%20TV/index.m3u8	saimo
+Globo NSC TV Chapecó	https://live.lixe.net/hls/g3/NSC%20TV%20Chapeco%20TV/index.m3u8	saimo
+Globo NSC TV Florianópolis	https://live.lixe.net/hls/g3/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8	saimo
+Globo PE	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/f2716e4746b43953d49bb88bdda300b4/error.txt	saimo
+Globo PE Asa Branca	https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Pernambuco%20TV/index.m3u8	saimo
+Globo Rede Amazônica Rio Branco	https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8	saimo
+Globo Rede Amazônica Rondônia	https://live.lixe.net/hls/g3/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8	saimo
+Globo RPC Foz do Iguaçu	https://live.lixe.net/hls/g3/RPC%20Foz%20do%20Igua%C3%A7u%20TV/index.m3u8	saimo
+Globo RPC Ponta Grossa	https://live.lixe.net/hls/g3/RPC%20Ponta%20Grossa%20TV/index.m3u8	saimo
+Globo TV Anhanguera Palmas	https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8	saimo
+Globo TV Cabo Branco	https://live.lixe.net/hls/g3/TV%20Cabo%20Branco%20TV/index.m3u8	saimo
+Globo TV Centro América Cuiabá	https://live.lixe.net/hls/g3/TV%20Centro%20Am%C3%A9rica%20TV/index.m3u8	saimo
+Globo TV Gazeta Alagoas	https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Alagoas%20TV/index.m3u8	saimo
+Globo TV Liberal Belém	https://live.lixe.net/hls/g3/TV%20Liberal%20Belem%20TV/index.m3u8	saimo
+Globo TV Morena MS	https://live.lixe.net/hls/g3/TV%20Morena%20TV/index.m3u8	saimo
+Globo TV Oeste Barreiras BA	https://live.lixe.net/hls/g3/Globo%20TV%20Oeste%20TV/index.m3u8	saimo
+Globo TV Tem Sorocaba	https://live.lixe.net/hls/g3/Globo%20Sorocaba%20TV/index.m3u8	saimo
+Globo TV Tribuna Santos	https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8	saimo
+GloboNews	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/bcb8e6af78f1017f27d10805e670dad5/error.txt	saimo
+Gloobinho	https://live.lixe.net/hls/g3/GLOOBINHO%20TV/index.m3u8	saimo
+Golf Channel	https://live.lixe.net/hls/g3/Golf%20Channel%20TV/index.m3u8	saimo
+HBO	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/767d1649a0ea3e9a3352204b7ee7fb76/error.txt	saimo
+History 2	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/17d1991e048d75973955e095438bee45/error.txt	saimo
+HTO Filmes	https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8	saimo
+ID - INVESTIGAÇÃO DISCOVERY FHD	http://governosptx.org:80/3llohwk4g9/kwf099q30o/91403.ts	ramys
+IMPD TV	https://live.lixe.net/hls/g3/IMPD%20TV%20TV/index.m3u8	saimo
+Lifetime	https://live.lixe.net/hls/g3/LIFE%20TIME%20TV/index.m3u8	saimo
+LNF TV	https://live.lixe.net/hls/g3/LNF%20TV%20TV/index.m3u8	saimo
+Max	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/max/index.m3u8	saimo
+MAX 02	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/97ef4893eb1b5516ac47f8039588f565/error.txt	saimo
+MAX 03	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/f45cef132090bd323cb71bf15cf088f9/error.txt	saimo
+MAX 04	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/max04/index.m3u8	saimo
+MAX 05	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/max05/index.m3u8	saimo
+Megapix	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/fe08f80bd859479208ebb38c37f6c897/error.txt	saimo
+Modo Viagem	https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%2B%20TV/index.m3u8	saimo
+Multishow	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/17518340864b023916e89ca0c21edd23/error.txt	saimo
+N Sports	https://eitvplay.appmembers.com.br/event190/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ	saimo
+NBA TV	https://live.lixe.net/hls/g3/NBA%20TV/index.m3u8	saimo
+Netflix Eventos 2026	https://live.lixe.net/hls/g3/NETFLIX%20Eventos%202026%20TV/index.m3u8	saimo
+NHK World	https://live.lixe.net/hls/g3/NHK%20TV/index.m3u8	saimo
+Nickelodeon (Brazil)	https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8	iptv-org
+OFF	http://governosptx.org:80/3llohwk4g9/kwf099q30o/8996.ts	ramys
+Paramount+ (Jogo 1)	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/3722525866303f3cfd19138634d5aede/error.txt	saimo
+Paramount+ (Jogo 2)	https://live.lixe.net/hls/g3/Paramount%2B%202%20TV/index.m3u8	saimo
+Paramount+ 03	https://d1-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/paramountplus03/index.m3u8	saimo
+Paramount+ 05	https://live.lixe.net/hls/g3/Paramount%2B%205%20TV/index.m3u8	saimo
+Porto Canal	https://live.lixe.net/hls/g3/Porto%20Canal%20PT%20TV/index.m3u8	saimo
+Premiere 2	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/1ee37093d7f806255a02d15357a6c6f9/error.txt	saimo
+Premiere 3	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/bd36934471b782e310c332fcee976a64/error.txt	saimo
+Premiere 4	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/646c0d33854b22bb3e9b7875ebf16511/error.txt	saimo
+Premiere 5	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/65a6a4865f3493a0d79e53538f99a7ed/error.txt	saimo
+Premiere 6	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/0da45ae754639ef860fdede220597c6f/error.txt	saimo
+Premiere 7	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/db1de8b3b4f674b4ffec797db8eb8ead/error.txt	saimo
+Premiere Clubes	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/f5cc38ce44825ef86028ba4d9bd684e7/error.txt	saimo
+Prime Box Brazil	https://live.lixe.net/hls/g3/Prime%20Box%20Brazil%20HD%20TV/index.m3u8	saimo
+Primer TV	http://200.194.238.229:8383/live/primer/playlist.m3u8	iptv-org
+Record BA Itapoan	https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8	saimo
+Record Campinas	https://live.lixe.net/hls/g3/Record%20Campinas%20TV/index.m3u8	saimo
+Record Curitiba	https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8	saimo
+Record DF	https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx	saimo
+RECORD GOIAS	http://governosptx.org:80/3llohwk4g9/kwf099q30o/106096.ts	ramys
+Record Litoral Vale do Parnaíba	https://live.lixe.net/hls/g3/Record%20Litoral%20e%20Vale%20TV/index.m3u8	saimo
+Record Manaus	https://live.lixe.net/hls/g3/RECORD%20MANAUS%20TV/index.m3u8	saimo
+Record MG	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/77684d070d312dcf78d1d7690f5dd6d9/error.txt	saimo
+Record Recife	https://live.lixe.net/hls/g3/Record%20Guararapes%20TV/index.m3u8	saimo
+Record RJ	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/a6fba5a5e920edaaff2f879d501584c5/error.txt	saimo
+Record RS	https://live.lixe.net/hls/g3/Record%20TV%20RS%20TV/index.m3u8	saimo
+Record TV Atalaia	https://live.lixe.net/hls/g3/Record%20TV%20Atalaia%20TV/index.m3u8	saimo
+Record TV Cidade Ceará	https://live.lixe.net/hls/g3/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3u8	saimo
+Rede Gospel	https://live.lixe.net/hls/g7/TV%20Rede%20Gospel%20TV/index.m3u8	saimo
+Rede Super	https://live.lixe.net/hls/g3/Rede%20Super%20TV/index.m3u8	saimo
+SBT Campinas	https://live.lixe.net/hls/g3/SBT%20Campinas%20TV/index.m3u8	saimo
+SBT Interior	https://live.lixe.net/hls/g3/SBT%20Interior%20TV/index.m3u8	saimo
+SBT JANGADEIRO	http://governosptx.org:80/3llohwk4g9/kwf099q30o/595274.ts	ramys
+SBT Nordeste	https://live.lixe.net/hls/g3/SBT%20Nordeste%20TV/index.m3u8	saimo
+SBT Norte	https://live.lixe.net/hls/g3/SBT%20TV%20NORTE%20TV/index.m3u8	saimo
+SBT Pará	https://live.lixe.net/hls/g3/SBT%20BELEM%20TV/index.m3u8	saimo
+SBT PIAUI	http://governosptx.org:80/3llohwk4g9/kwf099q30o/131432.ts	ramys
+SBT RN	https://live.lixe.net/hls/g3/TV%20PONTA%20NEGRA%20HD%20TV/index.m3u8	saimo
+SBT SP	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/1800875e73919671935f1d02ef225b9e/error.txt	saimo
+SBT TV Alterosa MG	https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8	saimo
+SBT TV Jangadeiro Ceará	https://live.lixe.net/hls/g3/TV%20JANGADEIRO%20HD%20TV/index.m3u8	saimo
+SBT TV Jornal Recife	https://live.lixe.net/hls/g3/SBT%20TV%20Jornal%20TV/index.m3u8	saimo
+Space	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/99b1bc04176ae844b7a5c708e85c3a04/error.txt	saimo
+Sport TV 1	https://live.lixe.net/hls/g3/Sport%20TV%201%20TV/index.m3u8	saimo
+Sport TV 2	https://live.lixe.net/hls/g3/Sport%20TV%202%20TV/index.m3u8	saimo
+Sport TV 3	https://live.lixe.net/hls/g3/Sport%20TV%203%20TV/index.m3u8	saimo
+Sport TV 4	https://live.lixe.net/hls/g3/Sport%20TV%204%20TV/index.m3u8	saimo
+Sport TV 5	https://live.lixe.net/hls/g3/Sport%20TV%205%20TV/index.m3u8	saimo
+Sport TV 6	https://live.lixe.net/hls/g3/Sport%20TV%206%20TV/index.m3u8	saimo
+Sport TV+	https://live.lixe.net/hls/g3/Sport%20TV%2B%20TV/index.m3u8	saimo
+SporTV	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/1f35231cc32a4b4bce71768110fb3a2e/error.txt	saimo
+SporTV 2	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/231daac865d0ec10411be8522b0872dd/error.txt	saimo
+SporTV 3	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/d163906fdb80164b66fe1800dfc26216/error.txt	saimo
+SportyNet	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/fc0d907650cdf7f463d0da2dce6955a0/error.txt	saimo
+Studio Universal	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/cfa90b6b8984e7ce8a7ecb9685262ab6/error.txt	saimo
+TCM	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/20cca5a0bbeedcdd54fcb2e064a97780/error.txt	saimo
+TCM 10	https://live.tcm10.com.br/tcm10hd/stream.m3u8	iptv-org
+Terra Viva	https://live.lixe.net/hls/g3/Terra%20Viva%20TV/index.m3u8	saimo
+TNT Sports 2	https://live.lixe.net/hls/g3/TNT%20SPORTS%202%20TV/index.m3u8	saimo
+TNT Sports 3	https://live.lixe.net/hls/g3/TNT%20SPORTS%203%20TV/index.m3u8	saimo
+TNT Sports 4	https://live.lixe.net/hls/g3/TNT%20SPORTS%204%20TV/index.m3u8	saimo
+TNT Séries	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/e9bf0df1ceaffd7a0f43a3594a5b8a0a/error.txt	saimo
+Travel Box Brazil	https://live.lixe.net/hls/g3/Travel%20Box%20Brazil%20HD%20TV/index.m3u8	saimo
+TV Cine Action	https://live.lixe.net/hls/g3/TV%20CINE%20ACTION%20TV/index.m3u8	saimo
+TV Cine Edition	https://live.lixe.net/hls/g3/TV%20Cine%20EDITION%20TV/index.m3u8	saimo
+TV Cine Emotion	https://live.lixe.net/hls/g3/TV%20Cine%20EMOTION%20TV/index.m3u8	saimo
+TV Cine Top	https://live.lixe.net/hls/g3/TV%20Cine%20top%20TV/index.m3u8	saimo
+TV Climatempo	https://live.lixe.net/hls/g3/TV%20Climatempo%20TV/index.m3u8	saimo
+TV Clube Web	https://live.lixe.net/hls/g3/Tv%20Clube%20Web%20TV/index.m3u8	saimo
+TV Mega Brejo	https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8	iptv-org
+TVE	https://live.lixe.net/hls/g3/TVE%20TV/index.m3u8	saimo
+X Sports	https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/d2ae101d997e22a9018965838b2025af/error.txt	saimo

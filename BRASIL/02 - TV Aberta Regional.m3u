@@ -1,0 +1,204 @@
+#EXTM3U
+# TV Aberta Regional — 100 canais — atualizado 05/12/2026 00:33
+#EXTINF:-1 tvg-id="Band Amazonas" tvg-name="Band Amazonas" tvg-logo="https://pixcdn.cfd/stella/img/LvET95/logo.png" group-title="TV Aberta Regional",Band Amazonas
+https://live.lixe.net/hls/g3/BAND%20MANAUS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band Bahia" tvg-name="Band Bahia" tvg-logo="https://pixcdn.cfd/stella/img/twbyWc/logo.webp" group-title="TV Aberta Regional",Band Bahia
+https://live.lixe.net/hls/g3/BAND%20BAHIA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band Campinas" tvg-name="Band Campinas" tvg-logo="https://pixcdn.cfd/stella/img/qRTY6u/logo.webp" group-title="TV Aberta Regional",Band Campinas
+https://live.lixe.net/hls/g3/Band%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band MG" tvg-name="Band MG" tvg-logo="https://pixcdn.cfd/stella/img/arh9Tr/logo.png" group-title="TV Aberta Regional",Band MG
+https://live.lixe.net/hls/g3/Band%20MG%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band Presidente Prudente" tvg-name="Band Presidente Prudente" tvg-logo="https://pixcdn.cfd/stella/img/VyZd7M/logo.webp" group-title="TV Aberta Regional",Band Presidente Prudente
+https://live.lixe.net/hls/g3/Band%20Pres.%20Prudente%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band RJ" tvg-name="Band RJ" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta Regional",Band RJ
+https://grupoa.satlabscloud.com.br/BAND_RIO/tracks-v1a1/mono.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="Band RN" tvg-name="Band RN" tvg-logo="https://pixcdn.cfd/stella/img/Rr5vFH/logo.png" group-title="TV Aberta Regional",Band RN
+https://live.lixe.net/hls/g3/BAND%20NATAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band RS" tvg-name="Band RS" tvg-logo="https://pixcdn.cfd/stella/img/7CRrBB/logo.webp" group-title="TV Aberta Regional",Band RS
+https://live.lixe.net/hls/g3/BAND%20PORTO%20ALEGRE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band SP" tvg-name="Band SP" tvg-logo="https://img.faz-o-eli.online/band.png" group-title="TV Aberta Regional",Band SP
+https://grupoa.satlabscloud.com.br/BAND_SP/tracks-v1a1/mono.ts.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="Band Tribuna Recife" tvg-name="Band Tribuna Recife" tvg-logo="https://pixcdn.cfd/stella/img/2KXavb/logo.png" group-title="TV Aberta Regional",Band Tribuna Recife
+https://live.lixe.net/hls/g3/BAND%20TV%20TRIBUNA%20RECIFE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo AM" tvg-name="Globo AM" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo AM
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/9fee8856aaf4167434354f916a4cf9f0/error.txt
+#EXTINF:-1 tvg-id="Globo Bahia Salvador" tvg-name="Globo Bahia Salvador" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo Bahia Salvador
+https://live.lixe.net/hls/g3/TV%20BAHIA%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo CE" tvg-name="Globo CE" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo CE
+https://live.lixe.net/hls/g3/TV%20Verdes%20Mares%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo DF" tvg-name="Globo DF" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo DF
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/8633a4a3ea5d45918745b752d369265e/error.txt
+#EXTINF:-1 tvg-id="Globo EPTV Campinas" tvg-name="Globo EPTV Campinas" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo EPTV Campinas
+https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo EPTV Central São Carlos" tvg-name="Globo EPTV Central São Carlos" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo EPTV Central São Carlos
+https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo EPTV Ribeirão Preto" tvg-name="Globo EPTV Ribeirão Preto" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo EPTV Ribeirão Preto
+https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo EPTV Sul de Minas" tvg-name="Globo EPTV Sul de Minas" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo EPTV Sul de Minas
+https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo ES" tvg-name="Globo ES" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo ES
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/ab58414930b545a92b01e205ec8f7bef/error.txt
+#EXTINF:-1 tvg-id="Globo GO" tvg-name="Globo GO" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo GO
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/73f5cce9a2ec9b86e89ec92ba82906e0/error.txt
+#EXTINF:-1 tvg-id="Globo Inter TV Alto Litoral" tvg-name="Globo Inter TV Alto Litoral" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo Inter TV Alto Litoral
+https://live.lixe.net/hls/g3/Inter%20TV%20Alto%20Litoral%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo Inter TV Cabugi Natal" tvg-name="Globo Inter TV Cabugi Natal" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo Inter TV Cabugi Natal
+https://live.lixe.net/hls/g3/GLOBO%20NATAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo Inter TV Costa Branca RN" tvg-name="Globo Inter TV Costa Branca RN" tvg-logo="https://pixcdn.cfd/stella/img/GEj9jk/logo.png" group-title="TV Aberta Regional",Globo Inter TV Costa Branca RN
+https://live.lixe.net/hls/g3/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo Inter TV Serra Mar" tvg-name="Globo Inter TV Serra Mar" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta Regional",Globo Inter TV Serra Mar
+https://live.lixe.net/hls/g3/InterTV%20Serra%20Mar%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo MG" tvg-name="Globo MG" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo MG
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/5ef18de9b3ed672dc9d1c1abc5d8be6f/error.txt
+#EXTINF:-1 tvg-id="Globo MG Inter TV Grande Minas" tvg-name="Globo MG Inter TV Grande Minas" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo MG Inter TV Grande Minas
+https://live.lixe.net/hls/g3/InterTv%20Grande%20Minas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo NSC TV Chapecó" tvg-name="Globo NSC TV Chapecó" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo NSC TV Chapecó
+https://live.lixe.net/hls/g3/NSC%20TV%20Chapeco%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo NSC TV Florianópolis" tvg-name="Globo NSC TV Florianópolis" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo NSC TV Florianópolis
+https://live.lixe.net/hls/g3/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo PB" tvg-name="Globo PB" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo PB
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/f69863b8c59aa76efee1367550021e31/error.txt
+#EXTINF:-1 tvg-id="Globo PE" tvg-name="Globo PE" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo PE
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/f2716e4746b43953d49bb88bdda300b4/error.txt
+#EXTINF:-1 tvg-id="Globo PE Asa Branca" tvg-name="Globo PE Asa Branca" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo PE Asa Branca
+https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Pernambuco%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo Rede Amazônica Rio Branco" tvg-name="Globo Rede Amazônica Rio Branco" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo Rede Amazônica Rio Branco
+https://live.lixe.net/hls/g3/REDE%20AMAZONICA%20RIO%20BRANCO%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo Rede Amazônica Rondônia" tvg-name="Globo Rede Amazônica Rondônia" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta Regional",Globo Rede Amazônica Rondônia
+https://live.lixe.net/hls/g3/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo RJ" tvg-name="Globo RJ" tvg-logo="https://img.faz-o-eli.online/globorj.png" group-title="TV Aberta Regional",Globo RJ
+https://live.lixe.net/hls/g3/GLOBO%20RJ%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo RPC Curitiba" tvg-name="Globo RPC Curitiba" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo RPC Curitiba
+https://live.lixe.net/hls/g3/GLOBO%20PR%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo RPC Foz do Iguaçu" tvg-name="Globo RPC Foz do Iguaçu" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta Regional",Globo RPC Foz do Iguaçu
+https://live.lixe.net/hls/g3/RPC%20Foz%20do%20Igua%C3%A7u%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo RPC Ponta Grossa" tvg-name="Globo RPC Ponta Grossa" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta Regional",Globo RPC Ponta Grossa
+https://live.lixe.net/hls/g3/RPC%20Ponta%20Grossa%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo RS" tvg-name="Globo RS" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo RS
+https://live.lixe.net/hls/g3/GLOBO%20RS%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="https://img.faz-o-eli.online/globosp.png" group-title="TV Aberta Regional",Globo SP
+https://live.lixe.net/hls/g3/GLOBO%20SP%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Anhanguera Palmas" tvg-name="Globo TV Anhanguera Palmas" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Anhanguera Palmas
+https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Cabo Branco" tvg-name="Globo TV Cabo Branco" tvg-logo="https://moobitv.com.br/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp" group-title="TV Aberta Regional",Globo TV Cabo Branco
+https://live.lixe.net/hls/g3/TV%20Cabo%20Branco%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Centro América Cuiabá" tvg-name="Globo TV Centro América Cuiabá" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Centro América Cuiabá
+https://live.lixe.net/hls/g3/TV%20Centro%20Am%C3%A9rica%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Gazeta Alagoas" tvg-name="Globo TV Gazeta Alagoas" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Gazeta Alagoas
+https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Alagoas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Liberal Belém" tvg-name="Globo TV Liberal Belém" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Liberal Belém
+https://live.lixe.net/hls/g3/TV%20Liberal%20Belem%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Morena MS" tvg-name="Globo TV Morena MS" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Morena MS
+https://live.lixe.net/hls/g3/TV%20Morena%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Oeste Barreiras BA" tvg-name="Globo TV Oeste Barreiras BA" tvg-logo="https://pixcdn.cfd/stella/img/ZMkQ6e/logo.png" group-title="TV Aberta Regional",Globo TV Oeste Barreiras BA
+https://live.lixe.net/hls/g3/Globo%20TV%20Oeste%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Sergipe Aracaju" tvg-name="Globo TV Sergipe Aracaju" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Sergipe Aracaju
+https://live.lixe.net/hls/g3/TV%20Sergipe%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Tem Bauru" tvg-name="Globo TV Tem Bauru" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Tem Bauru
+https://live.lixe.net/hls/g3/TV%20TEM%20BAURU%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Tem Sorocaba" tvg-name="Globo TV Tem Sorocaba" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Tem Sorocaba
+https://live.lixe.net/hls/g3/Globo%20Sorocaba%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Tribuna Santos" tvg-name="Globo TV Tribuna Santos" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Tribuna Santos
+https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Globo TV Vanguarda S.J. dos Campos" tvg-name="Globo TV Vanguarda S.J. dos Campos" tvg-logo="http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png" group-title="TV Aberta Regional",Globo TV Vanguarda S.J. dos Campos
+https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record BA Itapoan" tvg-name="Record BA Itapoan" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record BA Itapoan
+https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8
+#EXTINF:-1 tvg-id="record.tv.bahia.br" tvg-name="RECORD BAHIA" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD BAHIA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291650.ts
+#EXTINF:-1 tvg-id="record.tv.belem.br" tvg-name="RECORD BELEM" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD BELEM
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/241952.ts
+#EXTINF:-1 tvg-id="record.brasilia.br" tvg-name="RECORD BRASILIA" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD BRASILIA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/12988.ts
+#EXTINF:-1 tvg-id="Record Campinas" tvg-name="Record Campinas" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record Campinas
+https://live.lixe.net/hls/g3/Record%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record Curitiba" tvg-name="Record Curitiba" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record Curitiba
+https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record DF" tvg-name="Record DF" tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="TV Aberta Regional",Record DF
+https://net11.sattvgo.com.br/RECORD_DF/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="Record ES" tvg-name="Record ES" tvg-logo="https://1.embedcanaisdetv.com/images/record.png" group-title="TV Aberta Regional",Record ES
+#EXTVLCOPT:http-referrer=https://playerembedcanais.site/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36
+https://d3-ywppjexvlyulasvmgzjdftfjikth3011oq80soveui6lkbi2iza2zf.cdn8embed.xyz/recordes/index.m3u8
+#EXTINF:-1 tvg-id="Record GO" tvg-name="Record GO" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta Regional",Record GO
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/76e6cd2e136aec4acfd7cc5488cf30e7/error.txt
+#EXTINF:-1 tvg-id="record.tv.goias.br" tvg-name="RECORD GOIAS" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD GOIAS
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/106096.ts
+#EXTINF:-1 tvg-id="Record Litoral Vale do Parnaíba" tvg-name="Record Litoral Vale do Parnaíba" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta Regional",Record Litoral Vale do Parnaíba
+https://live.lixe.net/hls/g3/Record%20Litoral%20e%20Vale%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record Manaus" tvg-name="Record Manaus" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record Manaus
+https://live.lixe.net/hls/g3/RECORD%20MANAUS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record MG" tvg-name="Record MG" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta Regional",Record MG
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/77684d070d312dcf78d1d7690f5dd6d9/error.txt
+#EXTINF:-1 tvg-id="record.news.sc.br" tvg-name="RECORD NSC SANTA CATARINA" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD NSC SANTA CATARINA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291659.ts
+#EXTINF:-1 tvg-id="Record Recife" tvg-name="Record Recife" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record Recife
+https://live.lixe.net/hls/g3/Record%20Guararapes%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record RJ" tvg-name="Record RJ" tvg-logo="https://img.faz-o-eli.online/record.png" group-title="TV Aberta Regional",Record RJ
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/a6fba5a5e920edaaff2f879d501584c5/error.txt
+#EXTINF:-1 tvg-id="Record RS" tvg-name="Record RS" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record RS
+https://live.lixe.net/hls/g3/Record%20TV%20RS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="record.news.sc.br" tvg-name="RECORD SANTA CATARINA" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD SANTA CATARINA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/241179.ts
+#EXTINF:-1 tvg-id="tv.atalaia.br" tvg-name="RECORD SERGIPE - ATALAIA" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD SERGIPE - ATALAIA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/291656.ts
+#EXTINF:-1 tvg-id="tv.tropical.hd.record.br" tvg-name="RECORD TROPICAL" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD TROPICAL
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/225833.ts
+#EXTINF:-1 tvg-id="Record TV Atalaia" tvg-name="Record TV Atalaia" tvg-logo="https://moobitv.com.br/uploads/43ce22a9cc0d656860390cbd95359716.webp" group-title="TV Aberta Regional",Record TV Atalaia
+https://live.lixe.net/hls/g3/Record%20TV%20Atalaia%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Record TV Cidade Ceará" tvg-name="Record TV Cidade Ceará" tvg-logo="http://jaetv.live/uploads/logo_69ff807b5254b0.29136190.png" group-title="TV Aberta Regional",Record TV Cidade Ceará
+https://live.lixe.net/hls/g3/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="record.tv.cascavel.br" tvg-name="RECORD TV PARANA" tvg-logo="http://1.bp.blogspot.com/-XLsOZ60zFmY/Xk70eb1f_EI/AAAAAAAACGY/AxeGba7vVX0CNxveZAuNj3QzXwaN_t8FQCLcBGAsYHQ/s1600/record.png" group-title="TV Aberta Regional",RECORD TV PARANA
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/93892.ts
+#EXTINF:-1 tvg-id="Record TV Tropical RN" tvg-name="Record TV Tropical RN" tvg-logo="https://pixcdn.cfd/stella/img/SSMf2e/logo.png" group-title="TV Aberta Regional",Record TV Tropical RN
+https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT Campinas" tvg-name="SBT Campinas" tvg-logo="https://pixcdn.cfd/stella/img/RvrQMz/logo.png" group-title="TV Aberta Regional",SBT Campinas
+https://live.lixe.net/hls/g3/SBT%20Campinas%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT Interior" tvg-name="SBT Interior" tvg-logo="https://ocanal.com/wp-content/uploads/2025/11/IMG-20250909-WA0000.jpg" group-title="TV Aberta Regional",SBT Interior
+https://live.lixe.net/hls/g3/SBT%20Interior%20TV/index.m3u8
+#EXTINF:-1 tvg-id="tv.jangadeiro.br" tvg-name="SBT JANGADEIRO" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV Aberta Regional",SBT JANGADEIRO
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/595274.ts
+#EXTINF:-1 tvg-id="SBTNacional.br@SD" tvg-name="SBT Nacional" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="TV Aberta Regional",SBT Nacional
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 tvg-id="SBT Nordeste" tvg-name="SBT Nordeste" tvg-logo="https://pixcdn.cfd/stella/img/pVCgwP/logo.png" group-title="TV Aberta Regional",SBT Nordeste
+https://live.lixe.net/hls/g3/SBT%20Nordeste%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT Norte" tvg-name="SBT Norte" tvg-logo="https://pixcdn.cfd/stella/img/Jx8msT/logo.png" group-title="TV Aberta Regional",SBT Norte
+https://live.lixe.net/hls/g3/SBT%20TV%20NORTE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBTNovaMutum.br@SD" tvg-name="SBT Nova Mutum (818p)" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png" group-title="TV Aberta Regional",SBT Nova Mutum (818p)
+https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
+#EXTINF:-1 tvg-id="SBT Pará" tvg-name="SBT Pará" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta Regional",SBT Pará
+https://live.lixe.net/hls/g3/SBT%20BELEM%20TV/index.m3u8
+#EXTINF:-1 tvg-id="sbt.piaui.br" tvg-name="SBT PIAUI" tvg-logo="http://1.bp.blogspot.com/-w44XqjPTvWs/Xk70frnPuKI/AAAAAAAACGo/WLsOdZ3ANYApiYNooamMIhJAWiZwP2yLgCLcBGAsYHQ/s1600/sbt.png" group-title="TV Aberta Regional",SBT PIAUI
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/131432.ts
+#EXTINF:-1 tvg-id="SBT RJ" tvg-name="SBT RJ" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta Regional",SBT RJ
+https://live.lixe.net/hls/g3/SBT%20RJ%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT RN" tvg-name="SBT RN" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV Aberta Regional",SBT RN
+https://live.lixe.net/hls/g3/TV%20PONTA%20NEGRA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT RS" tvg-name="SBT RS" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta Regional",SBT RS
+https://live.lixe.net/hls/g3/SBT%20RS%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT Serra Dourada" tvg-name="SBT Serra Dourada" tvg-logo="https://moobitv.com.br/uploads/0063c23a2df4cbd75777488210160cec.webp" group-title="TV Aberta Regional",SBT Serra Dourada
+https://live.lixe.net/hls/g3/TV%20SERRA%20DOURADA%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT SP" tvg-name="SBT SP" tvg-logo="https://img.faz-o-eli.online/sbt.png" group-title="TV Aberta Regional",SBT SP
+https://788c2503c996e5096a9ad442b5f9e678.sv-nl-05-cloudfront-net.lat/stream/1800875e73919671935f1d02ef225b9e/error.txt
+#EXTINF:-1 tvg-id="SBT TV Alterosa Leste" tvg-name="SBT TV Alterosa Leste" tvg-logo="https://pixcdn.cfd/stella/img/SgugkL/logo.png" group-title="TV Aberta Regional",SBT TV Alterosa Leste
+https://live.lixe.net/hls/g3/SBT%20TV%20Alterosa%20Leste%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT TV Alterosa MG" tvg-name="SBT TV Alterosa MG" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta Regional",SBT TV Alterosa MG
+https://live.lixe.net/hls/g3/TV%20Alterosa%20Varginha%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT TV Aratu Bahia" tvg-name="SBT TV Aratu Bahia" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/69087893659951.Y3JvcCw5ODEsNzY4LDE5Niww.jpg" group-title="TV Aberta Regional",SBT TV Aratu Bahia
+https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/chunklist.m3u8
+#EXTINF:-1 tvg-id="SBT TV Jangadeiro Ceará" tvg-name="SBT TV Jangadeiro Ceará" tvg-logo="http://jaetv.live/uploads/logo_69ff8002171452.19958932.png" group-title="TV Aberta Regional",SBT TV Jangadeiro Ceará
+https://live.lixe.net/hls/g3/TV%20JANGADEIRO%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SBT TV Ponta Verde Alagoas" tvg-name="SBT TV Ponta Verde Alagoas" tvg-logo="https://pixcdn.cfd/stella/img/JtzkKf/logo.png" group-title="TV Aberta Regional",SBT TV Ponta Verde Alagoas
+https://live.lixe.net/hls/g3/SBT%20Ponta%20Verde%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVArapuan.br@SD" tvg-name="TV Arapuan" tvg-logo="https://i.imgur.com/3395A2h.png" group-title="TV Aberta Regional",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+#EXTINF:-1 tvg-id="TVClube.br@SD" tvg-name="TV Clube" tvg-logo="https://i.imgur.com/CpXjcyE.png" group-title="TV Aberta Regional",TV Clube
+https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+#EXTINF:-1 tvg-id="TV Clube Web" tvg-name="TV Clube Web" tvg-logo="https://pixcdn.cfd/stella/img/ZVvH2n/logo.png" group-title="TV Aberta Regional",TV Clube Web
+https://live.lixe.net/hls/g3/Tv%20Clube%20Web%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVE" tvg-name="TVE" tvg-logo="https://pixcdn.cfd/stella/img/3bydVH/logo.png" group-title="TV Aberta Regional",TVE
+https://live.lixe.net/hls/g3/TVE%20TV/index.m3u8
+#EXTINF:-1 tvg-id="TVE Bahia" tvg-name="TVE Bahia" tvg-logo="http://i.imgur.com/IWGyp65.jpeg" group-title="TV Aberta Regional",TVE Bahia
+https://live.lixe.net/hls/g8/TVE%20Bahia%20Mob/index.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" group-title="TV Aberta Regional",TVE RS
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
