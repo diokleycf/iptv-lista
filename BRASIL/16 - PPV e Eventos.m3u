@@ -1,0 +1,14 @@
+#EXTM3U
+# PPV e Eventos — 6 canais — atualizado 12/12/2026 09:06
+#EXTINF:-1 tvg-id="A Fazenda 18 1" tvg-name="A Fazenda 18 1" tvg-logo="https://img.faz-o-eli.online/afazenda2.png" group-title="PPV e Eventos",A Fazenda 18 1
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/cfe609eb6a0c48aced418a7ad4f84a21/error.txt
+#EXTINF:-1 tvg-id="A Fazenda 18 2" tvg-name="A Fazenda 18 2" tvg-logo="https://img.faz-o-eli.online/afazenda2.png" group-title="PPV e Eventos",A Fazenda 18 2
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/aeae6d9420a7cab0d81d9f4c3e4b314e/error.txt
+#EXTINF:-1 tvg-id="A Fazenda 18 3" tvg-name="A Fazenda 18 3" tvg-logo="https://img.faz-o-eli.online/afazenda2.png" group-title="PPV e Eventos",A Fazenda 18 3
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/fc0a77c9a5f61bd4a5be296d851ec358/error.txt
+#EXTINF:-1 tvg-id="A Fazenda 18 4" tvg-name="A Fazenda 18 4" tvg-logo="https://img.faz-o-eli.online/afazenda2.png" group-title="PPV e Eventos",A Fazenda 18 4
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/5e2523adb3b25871168256771e56835a/error.txt
+#EXTINF:-1 tvg-id="A Fazenda 18 5" tvg-name="A Fazenda 18 5" tvg-logo="https://img.faz-o-eli.online/afazenda2.png" group-title="PPV e Eventos",A Fazenda 18 5
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/08e9d7b02726234243b24c6203453368/error.txt
+#EXTINF:-1 tvg-id="UFC Fight Pass" tvg-name="UFC Fight Pass" tvg-logo="https://img.faz-o-eli.online/ufcfightpass.png" group-title="PPV e Eventos",UFC Fight Pass
+https://369aaf6de1e312b34944f6fdb6622b0f.sv-nl-07-cloudfront-net.lat/stream/737e1dde8136e2d521096d7dc90ef454/error.txt
