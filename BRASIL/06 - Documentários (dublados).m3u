@@ -1,0 +1,34 @@
+#EXTM3U
+# Documentários (dublados) — 16 canais — atualizado 19/12/2026 11:25
+#EXTINF:-1 tvg-id="A&E" tvg-name="A&E" tvg-logo="https://img.faz-o-eli.online/ae.png" group-title="Documentários (dublados)",A&E
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/5ff189d9de3635f9a68ad49fccee791f/error.txt
+#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="https://img.faz-o-eli.online/animalplanet.png" group-title="Documentários (dublados)",Animal Planet
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/088d6711ea07b8fc359a5f429bb9091f/error.txt
+#EXTINF:-1 tvg-id="Curta" tvg-name="Curta" tvg-logo="https://img.faz-o-eli.online/curta.png" group-title="Documentários (dublados)",Curta
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/852ae1baa6d18d5e481d40260d903077/error.txt
+#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="https://img.faz-o-eli.online/discoverychannel.png" group-title="Documentários (dublados)",Discovery Channel
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/525946e5e4a11142f8d813b325b2b4f3/error.txt
+#EXTINF:-1 tvg-id="discovery.br" tvg-name="DISCOVERY CHANNEL FHD*" tvg-logo="http://1.bp.blogspot.com/-gO9KQOa5_VM/Xk70PmiUxFI/AAAAAAAACD0/bActYU1lpyUhbKJQrR-parzrrGHAVIEkgCLcBGAsYHQ/s1600/discoverychannel.png" group-title="Documentários (dublados)",DISCOVERY CHANNEL FHD*
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/131176.ts
+#EXTINF:-1 tvg-id="discovery.home.and.health.br" tvg-name="DISCOVERY HOME & HEALT" tvg-logo="http://1.bp.blogspot.com/-rcT1Fa94uEY/Xk70QDg9_VI/AAAAAAAACD8/dx5QGsd5jY4q9mzoovf_KlUpuD56__JwQCLcBGAsYHQ/s1600/discoveryhomehealth.png" group-title="Documentários (dublados)",DISCOVERY HOME & HEALT
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/93902.ts
+#EXTINF:-1 tvg-id="Discovery Home & Health" tvg-name="Discovery Home & Health" tvg-logo="https://img.faz-o-eli.online/discoveryhh.png" group-title="Documentários (dublados)",Discovery Home & Health
+https://live.lixe.net/hls/g3/DISCOVERY%20H%26H%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Discovery ID" tvg-name="Discovery ID" tvg-logo="https://mondrian.claro.com.br/channels/inverse/investigacao-discovery.png" group-title="Documentários (dublados)",Discovery ID
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/b28146a92a657e688d5557fb45daf318/error.txt
+#EXTINF:-1 tvg-id="Discovery Science" tvg-name="Discovery Science" tvg-logo="https://img.faz-o-eli.online/discoveryscience.png" group-title="Documentários (dublados)",Discovery Science
+https://eitvplay.appmembers.com.br/event37/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-id="Discovery Theater" tvg-name="Discovery Theater" tvg-logo="https://img.faz-o-eli.online/discoverytheater.png" group-title="Documentários (dublados)",Discovery Theater
+https://live.lixe.net/hls/g3/DISCOVERY%20THEATER%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY TLC FHD" tvg-name="DISCOVERY TLC FHD" tvg-logo="http://2.bp.blogspot.com/-kIUVI9_YPPE/XmP60ycdyPI/AAAAAAAACPY/r6d1IMJFvDQsE-Il4Cic1BnuJN47QvI0ACK4BGAYYCw/s400/TLC.png" group-title="Documentários (dublados)",DISCOVERY TLC FHD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/91400.ts
+#EXTINF:-1 tvg-id="Discovery Turbo" tvg-name="Discovery Turbo" tvg-logo="https://img.faz-o-eli.online/discoveryturbo.png" group-title="Documentários (dublados)",Discovery Turbo
+https://eitvplay.appmembers.com.br/event36/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-id="Discovery World" tvg-name="Discovery World" tvg-logo="https://img.faz-o-eli.online/discoveryworld.png" group-title="Documentários (dublados)",Discovery World
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/6819c435d505519b71eb7c6c4b66e9be/error.txt
+#EXTINF:-1 tvg-id="History" tvg-name="History" tvg-logo="https://img.faz-o-eli.online/history.png" group-title="Documentários (dublados)",History
+https://grupoa.satlabscloud.com.br/HISTORY_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
+#EXTINF:-1 tvg-id="History 2" tvg-name="History 2" tvg-logo="https://img.faz-o-eli.online/history2.png" group-title="Documentários (dublados)",History 2
+https://0690a26e296bed4ee5cc2243f23a81c0.sv-nl-07-cloudfront-net.lat/stream/ff826214cdb102b91bfd4d05285f88d5/error.txt
+#EXTINF:-1 tvg-id="investigacao.discovery.br" tvg-name="ID - INVESTIGAÇÃO DISCOVERY FHD" tvg-logo="http://1.bp.blogspot.com/-Gecf4_UVW7Y/Xk70aNhiV0I/AAAAAAAACFs/1iczvzGT0XMxMqNaIWca9KCEgxaiuPuEgCLcBGAsYHQ/s1600/investigationdiscovery.png" group-title="Documentários (dublados)",ID - INVESTIGAÇÃO DISCOVERY FHD
+http://governosptx.org:80/3llohwk4g9/kwf099q30o/91403.ts
