@@ -1,0 +1,84 @@
+#EXTM3U
+# Esportes — 41 canais — atualizado 26/12/2026 12:20
+#EXTINF:-1 tvg-id="Amazon Prime Video 01" tvg-name="Amazon Prime Video 01" tvg-logo="https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video.png" group-title="Esportes",Amazon Prime Video 01
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/2192d731a25af1f3046754f302b145e8/error.txt
+#EXTINF:-1 tvg-id="Amazon Prime Video 02" tvg-name="Amazon Prime Video 02" tvg-logo="https://pub.itheone.org/epg-logos/2026-10-20-v2/amazon-prime-video-2.png" group-title="Esportes",Amazon Prime Video 02
+https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%202%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Band Sports" tvg-name="Band Sports" tvg-logo="https://img.faz-o-eli.online/bandsports.png" group-title="Esportes",Band Sports
+https://live.lixe.net/hls/g3/BAND%20Sports%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Canal OFF" tvg-name="Canal OFF" tvg-logo="https://img.faz-o-eli.online/off.png" group-title="Esportes",Canal OFF
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/bce229915a58f412f9ccfe3335b5f443/error.txt
+#EXTINF:-1 tvg-id="CazeTV" tvg-name="CazeTV" tvg-logo="https://img.faz-o-eli.online/cazetv.png" group-title="Esportes",CazeTV
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/fd8a3894c47c13f0bcc21e4d324b227c/error.txt
+#EXTINF:-1 tvg-id="CazeTV 2" tvg-name="CazeTV 2" tvg-logo="https://img.faz-o-eli.online/cazetv.png" group-title="Esportes",CazeTV 2
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/e991b203f629a1c60dbb82e6a2461dae/error.txt
+#EXTINF:-1 tvg-id="Combate" tvg-name="Combate" tvg-logo="https://img.faz-o-eli.online/combate.png" group-title="Esportes",Combate
+https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="https://pixcdn.cfd/stella/img/DjwPUc/logo.png" group-title="Esportes",DAZN 2
+https://live.lixe.net/hls/g3/DAZN%202%20TV/index.m3u8
+#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://img.faz-o-eli.online/espn.png" group-title="Esportes",ESPN
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/77c82f813847c5569aac157f5c8bb9b3/error.txt
+#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2" tvg-logo="https://img.faz-o-eli.online/espn2.png" group-title="Esportes",ESPN 2
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/c24acd7d854b2fd012f5a7294386073c/error.txt
+#EXTINF:-1 tvg-id="ESPN 3" tvg-name="ESPN 3" tvg-logo="https://img.faz-o-eli.online/espn3.png" group-title="Esportes",ESPN 3
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/078ebd6f04b546609331ca58cf61cea7/error.txt
+#EXTINF:-1 tvg-id="ESPN 4" tvg-name="ESPN 4" tvg-logo="https://redeflixapi.click/assets/channel-logos/f9487ad489e58538efaacad6.webp" group-title="Esportes",ESPN 4
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/9604df649b84a5bc2626428f1cf34099/error.txt
+#EXTINF:-1 tvg-id="ESPN 5" tvg-name="ESPN 5" tvg-logo="https://img.faz-o-eli.online/espn5.png" group-title="Esportes",ESPN 5
+https://eitvplay.appmembers.com.br/event28/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-id="ESPN 6" tvg-name="ESPN 6" tvg-logo="https://img.faz-o-eli.online/espn6.png" group-title="Esportes",ESPN 6
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/e85c49fef2c78cb0673ca5d0d67be7ea/error.txt
+#EXTINF:-1 tvg-id="Esports TV" tvg-name="Esports TV" tvg-logo="https://pixcdn.cfd/stella/img/KdeWsa/logo.png" group-title="Esportes",Esports TV
+https://live.lixe.net/hls/g3/Esports%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Fish TV" tvg-name="Fish TV" tvg-logo="https://mondrian.claro.com.br/channels/inverse/fish-tv.png" group-title="Esportes",Fish TV
+https://grupoa.satlabscloud.com.br/FISH_TV_HD/index.m3u8?token=WdS7zWq3VkMZEiAMjl4J4FqMFjkNjpkV
+#EXTINF:-1 tvg-id="Gama esportiva RJ" tvg-name="Gama esportiva RJ" tvg-logo="" group-title="Esportes",Gama esportiva RJ
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594809.ts
+#EXTINF:-1 tvg-id="GE TV" tvg-name="GE TV" tvg-logo="https://mondrian.claro.com.br/channels/inverse/ge-tv.png" group-title="Esportes",GE TV
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/6f0a55e146779197a87309684c3a23e9/error.txt
+#EXTINF:-1 tvg-id="LNF TV" tvg-name="LNF TV" tvg-logo="https://pixcdn.cfd/stella/img/pXJq4C/logo.png" group-title="Esportes",LNF TV
+https://live.lixe.net/hls/g3/LNF%20TV%20TV/index.m3u8
+#EXTINF:-1 tvg-id="N Sports" tvg-name="N Sports" tvg-logo="https://1.embedcanaisdetv.com/images/nsports.png" group-title="Esportes",N Sports
+https://eitvplay.appmembers.com.br/event190/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
+#EXTINF:-1 tvg-id="Paramount+ (Jogo 2)" tvg-name="Paramount+ (Jogo 2)" tvg-logo="https://www.fontedecanais.gs/logos/canais/paramountplus.png" group-title="Esportes",Paramount+ (Jogo 2)
+https://live.lixe.net/hls/g3/Paramount%2B%202%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Porto Canal" tvg-name="Porto Canal" tvg-logo="https://pixcdn.cfd/stella/img/BpbTZ5/logo.png" group-title="Esportes",Porto Canal
+https://live.lixe.net/hls/g3/Porto%20Canal%20PT%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Premiere 2" tvg-name="Premiere 2" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 2
+https://live.lixe.net/hls/g3/PREMIERE%202%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Premiere 3" tvg-name="Premiere 3" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 3
+https://live.lixe.net/hls/g3/PREMIERE%203%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Premiere 4" tvg-name="Premiere 4" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 4
+https://live.lixe.net/hls/g3/PREMIERE%204%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Premiere 5" tvg-name="Premiere 5" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere 5
+https://live.lixe.net/hls/g3/PREMIERE%205%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Premiere 6" tvg-name="Premiere 6" tvg-logo="https://mondrian.claro.com.br/channels/inverse/premiere.png" group-title="Esportes",Premiere 6
+https://live.lixe.net/hls/g3/PREMIERE%206%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="Premiere Clubes" tvg-name="Premiere Clubes" tvg-logo="https://img.faz-o-eli.online/premiere.png" group-title="Esportes",Premiere Clubes
+https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20UHD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="record.interior.br" tvg-name="Rádio futebol interior SP" tvg-logo="" group-title="Esportes",Rádio futebol interior SP
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594777.ts
+#EXTINF:-1 tvg-id="Rádio sintonia esportiva RJ" tvg-name="Rádio sintonia esportiva RJ" tvg-logo="" group-title="Esportes",Rádio sintonia esportiva RJ
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594806.ts
+#EXTINF:-1 tvg-id="Sport TV 3" tvg-name="Sport TV 3" tvg-logo="https://pixcdn.cfd/stella/img/7j3y4L/logo.png" group-title="Esportes",Sport TV 3
+https://live.lixe.net/hls/g3/Sport%20TV%203%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SporTV" tvg-name="SporTV" tvg-logo="https://img.faz-o-eli.online/sportv.png" group-title="Esportes",SporTV
+https://live.lixe.net/hls/g3/SporTV%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SporTV 2" tvg-name="SporTV 2" tvg-logo="https://img.faz-o-eli.online/sportv2.png" group-title="Esportes",SporTV 2
+https://live.lixe.net/hls/g3/SporTV2%20HD%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SporTV 3" tvg-name="SporTV 3" tvg-logo="https://img.faz-o-eli.online/sportv3.png" group-title="Esportes",SporTV 3
+https://live.lixe.net/hls/g3/SporTV3%20HD%2B%20TV/index.m3u8
+#EXTINF:-1 tvg-id="SportyNet" tvg-name="SportyNet" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/4b23e898f9f13b11b2dabb39f7d50961/error.txt
+#EXTINF:-1 tvg-id="SportyNet+ 2" tvg-name="SportyNet+ 2" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet+ 2
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/66357d305da24f6e1257b83ff202b97f/error.txt
+#EXTINF:-1 tvg-id="SportyNet+ 3" tvg-name="SportyNet+ 3" tvg-logo="https://img.faz-o-eli.online/sportynet.png" group-title="Esportes",SportyNet+ 3
+https://455e675323b0e9946013423580ce42a6.sv-nl-07-cloudfront-net.lat/stream/4a9fe5ffb74995712cd530ba2527aaa4/error.txt
+#EXTINF:-1 tvg-id="TraceBrazuca.fr@HD" tvg-name="Trace Brazuca" tvg-logo="https://i.imgur.com/DFBocPu.png" group-title="Esportes",Trace Brazuca
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
+#EXTINF:-1 tvg-id="UFC FIGHT 02" tvg-name="UFC FIGHT 02" tvg-logo="https://img.magnific.com/vetores-premium/logotipo-bonito-do-ufc-sports_1302235-5602.jpg?semt=ais_hybrid&w=740&q=80" group-title="Esportes",UFC FIGHT 02
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2403506.ts
+#EXTINF:-1 tvg-id="UFC FIGHT 03" tvg-name="UFC FIGHT 03" tvg-logo="https://img.magnific.com/vetores-premium/logotipo-bonito-do-ufc-sports_1302235-5602.jpg?semt=ais_hybrid&w=740&q=80" group-title="Esportes",UFC FIGHT 03
+http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2403507.ts
+#EXTINF:-1 tvg-id="X Sports" tvg-name="X Sports" tvg-logo="https://img.faz-o-eli.online/xsports.png" group-title="Esportes",X Sports
+https://live.lixe.net/hls/g2/VIVO%209%20TV/index.m3u8

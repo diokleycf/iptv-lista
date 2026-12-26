@@ -1,0 +1,739 @@
+Falharam em 26/12/2026 12:20:
+
+# CONFIRMADOS (falharam 2 rodadas seguidas -> REMOVIDOS)
+- Shootfighter: O Combate Mortal (1993)	http://celoricdn.online:80/movie/Lucas1234/Lucas1234/5573798.aria2	ramys
+- UFC 321: Aspinall vs. Gane	http://celoricdn.online:80/movie/Lucas1234/Lucas1234/5585197.aria2	ramys
+- UFC Fight Night 265: Tsarukyan vs. Hooker	http://celoricdn.online:80/movie/Lucas1234/Lucas1234/5585337.aria2	ramys
+- UFC on ESPN 66: Machado Garry vs. Prates	http://celoricdn.online:80/movie/Lucas1234/Lucas1234/5585338.aria2	ramys
+24H Animes	https://live.lixe.net/hls/g3/ANIME%20TV%20TV/index.m3u8	saimo
+24H Dragon Ball	https://live.lixe.net/hls/g3/Dragon%20Ball%20TV/index.m3u8	saimo
+24H Dragon Ball Super	https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8	saimo
+24H Game of Thrones	https://live.lixe.net/hls/g3/Game%20of%20Thrones%20TV/index.m3u8	saimo
+24H Harry Potter	https://live.lixe.net/hls/g3/Harry%20Potter%20TV/index.m3u8	saimo
+24H Todas as Flores	https://live.lixe.net/hls/g3/Todas%20as%20Flores%20TV/index.m3u8	saimo
+24H Velozes e Furiosos	https://live.lixe.net/hls/g3/The%20Fast%20and%20the%20Furious%20TV/index.m3u8	saimo
+24H Vencedores do Oscar	https://live.lixe.net/hls/g3/WINNERS%20OF%20OSCAR%20TV/index.m3u8	saimo
+24H Vikings	https://live.lixe.net/hls/g3/Vikings%20TV/index.m3u8	saimo
+24H-BABY LOONEY TUNES	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299737.m3u8	ramys
+24H-CURTAS METRAGENS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300060.m3u8	ramys
+24H-DC COMICS-DUOLOGIA MULHER MARAVILHA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300145.m3u8	ramys
+24H-EU A PATROA E AS CRIANCAS S01	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300181.m3u8	ramys
+24H-EU A PATROA E AS CRIANCAS S02	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300182.m3u8	ramys
+24H-EU A PATROA E AS CRIANCAS S03	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300183.m3u8	ramys
+24H-EU A PATROA E AS CRIANCAS S04	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300184.m3u8	ramys
+24H-EU A PATROA E AS CRIANCAS S05	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300185.m3u8	ramys
+24H-MARVEL-FILMES 1	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300302.m3u8	ramys
+24H-MARVEL-FILMES 2	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300303.m3u8	ramys
+24H-MINI FILMES	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299918.m3u8	ramys
+24H-MUSICA ELETRONICA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300332.m3u8	ramys
+24H-MUSICA FORRO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300333.m3u8	ramys
+24H-MUSICAS FUNK	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300334.m3u8	ramys
+24H-MUSICAS PAGODE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300336.m3u8	ramys
+24H-MUSICAS POP	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300337.m3u8	ramys
+24H-MUSICAS POP NACIONAL	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300338.m3u8	ramys
+24H-MUSICAS RAP	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300339.m3u8	ramys
+24H-MUSICAS SERTANEJO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300340.m3u8	ramys
+24H-PAGODE DA OFENSA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300093.m3u8	ramys
+24H-PLANET SURVIVAL	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2299805.m3u8	ramys
+[L] No Amor e Na Música (2025)	http://celoricdn.online:80/movie/Lucas1234/Lucas1234/5593592.aria2	ramys
+A Fazenda 18 Mosaico	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%20MOSAICO%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 2	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%202%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 3	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%203%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 4	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%204%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 5	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%205%20TV/index.m3u8	saimo
+A Fazenda 18 Sinal 6	https://live.lixe.net/hls/g3/A%20FAZENDA%2018%20SINAL%206%20TV/index.m3u8	saimo
+A&E Latin America Brazil	http://79.127.238.228:14551	iptv-org
+ABC News Live 1	https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8	int-Estados Unidos
+Adrenalina Pura TV Brazil	https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8	iptv-org
+AgroBrasil TV	http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8	freetv
+AgroBrasil TV (720p)	http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8	iptv-org
+AgroMais	http://45.177.114.115/agromais/index.m3u8	iptv-org
+Alpha Channel	https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8	iptv-org
+Amazon Prime Video 03	https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%203%20TV/index.m3u8	saimo
+Amazon Prime Video 04	https://live.lixe.net/hls/g3/Amazon%20Prime%20Video%204%20TV/index.m3u8	saimo
+AMC FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113146.m3u8	ramys
+Animal Planet FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113177.m3u8	ramys
+Apple TV 01	https://live.lixe.net/hls/g3/Apple%20TV%2B%20TV/index.m3u8	saimo
+ARG: Rural	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1584010.m3u8	ramys
+ARG: TNT Sports	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583993.m3u8	ramys
+ATHLETICO - PR X SÃO PAULO 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/630866.ts	ramys
+ATHLETICO - PR X SÃO PAULO 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594008.ts	ramys
+Avatar: A lenda de Aang	https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8	iptv-org
+AXN FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113160.m3u8	ramys
+BAHIA X ATLÉTICO - MG 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/592536.ts	ramys
+BAHIA X ATLÉTICO - MG 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/257414.ts	ramys
+Band Amazonas	https://live.lixe.net/hls/g3/BAND%20MANAUS%20TV/index.m3u8	saimo
+Band Bahia	https://live.lixe.net/hls/g3/BAND%20BAHIA%20TV/index.m3u8	saimo
+Band Belem	http://celoricdn.online:80/live/Lucas1234/Lucas1234/5596997.m3u8	ramys
+Band Campinas	https://live.lixe.net/hls/g3/Band%20Campinas%20TV/index.m3u8	saimo
+BAND CASCAVEL TV TAROBA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828777.m3u8	ramys
+BAND CEARA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828778.m3u8	ramys
+Band FM Bahia	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594788.ts	ramys
+BAND MANAIRA PARAIBA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828776.m3u8	ramys
+Band MG	https://live.lixe.net/hls/g3/Band%20MG%20HD%20TV/index.m3u8	saimo
+Band News FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113206.m3u8	ramys
+Band News  Goiânia	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594762.ts	ramys
+Band News RJ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594802.ts	ramys
+Band Presidente Prudente	https://live.lixe.net/hls/g3/Band%20Pres.%20Prudente%20TV/index.m3u8	saimo
+Band RN	https://live.lixe.net/hls/g3/BAND%20NATAL%20HD%20TV/index.m3u8	saimo
+Band RS	https://live.lixe.net/hls/g3/BAND%20PORTO%20ALEGRE%20TV/index.m3u8	saimo
+BAND TV CAMPINAS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108567.m3u8	ramys
+BAND TV GOIANIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108576.m3u8	ramys
+BAND TV MINAS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108577.m3u8	ramys
+BAND TV NEWS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108569.m3u8	ramys
+BAND TV PARANA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108584.m3u8	ramys
+BAND TV RJ	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108568.m3u8	ramys
+BAND TV RS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108573.m3u8	ramys
+BAND TV SP	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108566.m3u8	ramys
+BAND TV SPORTS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108579.m3u8	ramys
+BAND TV TRIBUNA RECIFE [P]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828775.m3u8	ramys
+BandSports FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113136.m3u8	ramys
+Benfica TV	https://live.lixe.net/hls/g3/Benfica%20TV%20PT%20TV/index.m3u8	saimo
+BET Pluto TV BR	https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8	iptv-org
+Blits TV	https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8	saimo
+Bloomberg	https://live.lixe.net/hls/g3/BLOOMBERG%20TV/index.m3u8	saimo
+BM&C News	https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8	iptv-org
+Bob Esponja Calca Quadrada	https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8	iptv-org
+Cabo Frio TV	https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8	iptv-org
+Canal 11	https://live.lixe.net/hls/g3/Canal%2011%20PT%20TV/index.m3u8	saimo
+Canal GOAT	https://live.lixe.net/hls/g3/Canal%20GOAT%20TV/index.m3u8	saimo
+CANAL GOAT 01	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/275100.ts	ramys
+CANAL GOAT 02	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/289540.ts	ramys
+CANAL GOAT 03	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/289541.ts	ramys
+Canal Libras	https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8	iptv-org
+CANAL OFF FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828791.m3u8	ramys
+Canal Ricos	https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8	iptv-org
+Cartoon Network FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113209.m3u8	ramys
+CARTOONITO FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/18252.m3u8	ramys
+CazeTV 3	https://live.lixe.net/hls/g3/CazeTV%203%20TV/index.m3u8	saimo
+CAZÉ TV	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/227520.ts	ramys
+CBS News 24/7	https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8	int-Estados Unidos
+Cine Terror BR	https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8	iptv-org
+Cinemax FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113166.m3u8	ramys
+Cinturao Verde	https://play.redecinturaoverde.com.br/playlist.m3u8	iptv-com
+CNA International	https://freem3u.xyz/api/live/play.m3u8?vid=112	int-Singapura
+CNBC Brasil	https://live.lixe.net/hls/g3/CNBC%20Brasil%20UHD%20TV/index.m3u8	saimo
+CNN	https://tvsen6.aynaott.com/cnn/index.m3u8	int-Estados Unidos
+CNN International	https://live.lixe.net/hls/g3/CNN%20INTERNATIONAL%20TV/index.m3u8	saimo
+CNN International	https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8	int-Estados Unidos
+Combate FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113145.m3u8	ramys
+Comedy Central Pluto TV BR	https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8	iptv-org
+CRUZEIRO X INTERNACIONAL 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1140854.ts	ramys
+CRUZEIRO X INTERNACIONAL 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/630868.ts	ramys
+Cultura Para	http://170.84.165.204/CANAL_21_HD/index.m3u8	iptv-org
+Curta!	http://celoricdn.online:80/live/Lucas1234/Lucas1234/17633.m3u8	ramys
+CURTA! FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828801.m3u8	ramys
+DAZN	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/54928.ts	ramys
+DAZN 04	http://celoricdn.online:80/live/Lucas1234/Lucas1234/922592.m3u8	ramys
+DAZN 1	http://celoricdn.online:80/live/Lucas1234/Lucas1234/922589.m3u8	ramys
+DAZN 3	http://celoricdn.online:80/live/Lucas1234/Lucas1234/922591.m3u8	ramys
+Detetives Medicos	https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8	iptv-org
+Discovery Channel FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113176.m3u8	ramys
+DISCOVERY CHANNEL FHD*	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/131176.ts	ramys
+DISCOVERY H&H	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828807.m3u8	ramys
+DISCOVERY H&H FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828804.m3u8	ramys
+DISCOVERY HOME & HEALT	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/93902.ts	ramys
+Discovery Home & Health FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113223.m3u8	ramys
+Discovery Kids FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113215.m3u8	ramys
+Discovery Science FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113174.m3u8	ramys
+Discovery Theater FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113171.m3u8	ramys
+Discovery Turbo FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113173.m3u8	ramys
+Discovery World FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113172.m3u8	ramys
+Disney Cartoon	https://live.lixe.net/hls/g3/Disney%20Cartoon%20TV/index.m3u8	saimo
+Dog TV	https://live.lixe.net/hls/g3/DOG%20HD%20TV/index.m3u8	saimo
+DreamWorks	https://live.lixe.net/hls/g3/Dreamworks%20TV/index.m3u8	saimo
+EC: GOL TV	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378660.m3u8	ramys
+Elemental Channel	https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8	iptv-org
+ESPN (Brazil)	http://181.78.197.59:8000/play/a07z/index.m3u8	iptv-org
+Esporte total	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594765.ts	ramys
+Euronews French	https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8	int-França
+Euronews German	https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8	int-Alemanha
+Euronews Portuguese	https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8	int-Portugal
+Euronews Spanish	https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8	int-Espanha
+Eurosport 1	https://live.lixe.net/hls/g3/EUROSPORT%201%20TV/index.m3u8	saimo
+Eurosport 2	https://live.lixe.net/hls/g3/EUROSPORT%202%20TV/index.m3u8	saimo
+FailArmy Brazil	https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8	iptv-org
+FIFA+ Portuguese	https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8	iptv-org
+Film & Arts	https://live.lixe.net/hls/g3/Film%20%26%20Arts%20HD%20TV/index.m3u8	saimo
+Filmes Ação	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378718.m3u8	ramys
+Filmes Suspense	https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8	iptv-org
+FISH TV FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828818.m3u8	ramys
+FLAMENGO X CHAPECOENSE 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/161323.ts	ramys
+FLAMENGO X CHAPECOENSE 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/161322.ts	ramys
+Fora Tedio TV	https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8	iptv-org
+Fox News Channel	https://p14.usnlive.com/stream/foxnews.m3u8	int-Estados Unidos
+France 24	https://freem3u.xyz/api/live/play.m3u8?vid=10007	int-França
+France 24 English	https://france24.lls.pbs.org/index.m3u8	int-França
+Fórmula 1	https://live.lixe.net/hls/g3/Formula1(F1)%20TV/index.m3u8	saimo
+Ghost TV (712p)	https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8	iptv-org
+GLOBO AMAPÁ	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2168410.m3u8	ramys
+GLOBO AMAZONICA MANAUS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168926.ts	ramys
+GLOBO AMAZONICA PORTO VELHO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/410455.m3u8	ramys
+GLOBO AMAZONICA RO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168961.ts	ramys
+GLOBO AMAZÔNICA CRUZEIRO ACRE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168962.ts	ramys
+GLOBO AMAZÔNICA MACAPÁ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168928.ts	ramys
+GLOBO AMAZÔNICA PORTO VELHO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168929.ts	ramys
+GLOBO ANHANGUERA CATALAO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794730.m3u8	ramys
+Globo Araxá MG	http://offthesun.net:80/live/Q95xJg/7gkKXe/162710.m3u8	saimo
+GLOBO BAHIA SANTA CRUZ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168963.ts	ramys
+GLOBO BAHIA VDC	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168964.ts	ramys
+Globo Bahia Vitória da Conquista	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4616972.m3u8	ramys
+GLOBO BELO HORIZONTE FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451621.m3u8	ramys
+GLOBO BOA VISTA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/410452.m3u8	ramys
+Globo Brasilia	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38965.m3u8	ramys
+Globo Brasilia FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38966.m3u8	ramys
+GLOBO CENTRO AMERICA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168966.ts	ramys
+Globo EPTV Campinas	https://live.lixe.net/hls/g3/EPTV%20Campinas%20TV/index.m3u8	saimo
+GLOBO EPTV CAMPINAS FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451626.m3u8	ramys
+Globo EPTV Central São Carlos	https://live.lixe.net/hls/g3/EPTV%20Central%20TV/index.m3u8	saimo
+GLOBO EPTV CENTRAL SÃO CARLOS SP	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168932.ts	ramys
+Globo EPTV Ribeirao Preto	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38853.m3u8	ramys
+GLOBO EPTV RIBEIRAO PRETO FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451628.m3u8	ramys
+Globo EPTV Ribeirão Preto	https://live.lixe.net/hls/g3/EPTV%20Ribeirao%20TV/index.m3u8	saimo
+Globo EPTV Sul de Minas	https://live.lixe.net/hls/g3/Globo%20EPTV%20Varginha%20TV/index.m3u8	saimo
+GLOBO EPTV SUL DE MINAS FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451630.m3u8	ramys
+GLOBO EPTV SÃO CARLOS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/442383.m3u8	ramys
+GLOBO FEIRA DE SANTANA BAHIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144113.m3u8	ramys
+Globo Integração Divinópolis	http://offthesun.net:80/live/Q95xJg/7gkKXe/162675.m3u8	saimo
+GLOBO INTEGRAÇÃO UBERLÂNDIA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168974.ts	ramys
+GLOBO INTER TV ALTO LITORAL FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451632.m3u8	ramys
+GLOBO INTER TV CABUGI	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451634.m3u8	ramys
+GLOBO INTER TV CORONEL FABRICIANO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168979.ts	ramys
+Globo Inter TV Costa Branca RN	https://live.lixe.net/hls/g3/INTERTV%20COSTA%20BRANCA%20TV/index.m3u8	saimo
+Globo Inter TV dos Vales	http://offthesun.net:80/live/Q95xJg/7gkKXe/162713.m3u8	saimo
+GLOBO INTER TV DOS VALES FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451636.m3u8	ramys
+GLOBO INTER TV GRANDE MINAS MG FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451638.m3u8	ramys
+GLOBO INTER VALE MG	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113058.m3u8	ramys
+GLOBO INTERTV PLANICIE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1792460.m3u8	ramys
+GLOBO JUAZEIRO BAHIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144109.m3u8	ramys
+GLOBO MARANHÃO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/39024.m3u8	ramys
+Globo MG Inter TV Grande Minas	https://live.lixe.net/hls/g3/InterTv%20Grande%20Minas%20TV/index.m3u8	saimo
+Globo News FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113205.m3u8	ramys
+GLOBO NSC BLUMENAU FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451640.m3u8	ramys
+GLOBO NSC CHAPECO FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451642.m3u8	ramys
+GLOBO NSC CRICIUMA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451644.m3u8	ramys
+GLOBO NSC FLORIANÓPOLIS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168987.ts	ramys
+GLOBO NSC JOINVILLE FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451646.m3u8	ramys
+Globo NSC TV Blumenau	http://offthesun.net:80/live/Q95xJg/7gkKXe/162778.m3u8	saimo
+Globo NSC TV Centro Oeste	http://offthesun.net:80/live/Q95xJg/7gkKXe/193333.m3u8	saimo
+Globo NSC TV Chapecó	https://live.lixe.net/hls/g3/NSC%20TV%20Chapeco%20TV/index.m3u8	saimo
+Globo NSC TV Criciúma	http://offthesun.net:80/live/Q95xJg/7gkKXe/162789.m3u8	saimo
+Globo NSC TV Florianopolis	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38907.m3u8	ramys
+GLOBO NSC TV FLORIANOPOLIS FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451648.m3u8	ramys
+Globo NSC TV Florianópolis	https://live.lixe.net/hls/g3/NSC%20TV%20FLORIANOPOLIS%20HD%20TV/index.m3u8	saimo
+Globo NSC TV Joinville	http://offthesun.net:80/live/Q95xJg/7gkKXe/162719.m3u8	saimo
+GLOBO PE (ASA BRANCA)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113383.m3u8	ramys
+Globo PE Asa Branca	https://live.lixe.net/hls/g3/TV%20Asa%20Branca%20de%20Pernambuco%20TV/index.m3u8	saimo
+GLOBO PERNAMBUCO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295678.m3u8	ramys
+GLOBO RBS PASSO FUNDO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168995.ts	ramys
+GLOBO RBS PORTO ALEGRE FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451650.m3u8	ramys
+GLOBO RBS TV BAGE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144107.m3u8	ramys
+Globo RBS TV Caxias do Sul	http://offthesun.net:80/live/Q95xJg/7gkKXe/83438.m3u8	saimo
+GLOBO RBS TV CAXIAS DO SUL FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451652.m3u8	ramys
+Globo RBS TV Cruz Alta	http://offthesun.net:80/live/Q95xJg/7gkKXe/165433.m3u8	saimo
+Globo RBS TV Passo Fundo	http://offthesun.net:80/live/Q95xJg/7gkKXe/162761.m3u8	saimo
+GLOBO RBS TV PASSO FUNDO FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451654.m3u8	ramys
+Globo RBS TV Pelotas	http://offthesun.net:80/live/Q95xJg/7gkKXe/86690.m3u8	saimo
+GLOBO RBS TV PELOTAS FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451656.m3u8	ramys
+Globo RBS TV Santa Maria	http://offthesun.net:80/live/Q95xJg/7gkKXe/147416.m3u8	saimo
+GLOBO RBS TV SANTA ROSA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169005.ts	ramys
+GLOBO RBS TV URUGUAIANA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169006.ts	ramys
+Globo Rede Amazonica	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38926.m3u8	ramys
+Globo Rede Amazonica Manaus	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38928.m3u8	ramys
+Globo Rede Amazonica Rio Branco	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38936.m3u8	ramys
+GLOBO REDE AMAZONICA RONDONIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451658.m3u8	ramys
+Globo Rede Amazônica Rondônia	https://live.lixe.net/hls/g3/Rede%20Amaz%C3%B4nica%20Porto%20Velho%20TV/index.m3u8	saimo
+Globo Rede Bahia	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38938.m3u8	ramys
+Globo Rede Boa Vista	http://offthesun.net:80/live/Q95xJg/7gkKXe/162554.m3u8	saimo
+Globo Rede Macapá	http://offthesun.net:80/live/Q95xJg/7gkKXe/162723.m3u8	saimo
+GLOBO RJ FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451660.m3u8	ramys
+GLOBO RJ PLANÍCIE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168925.ts	ramys
+Globo RPC Cascavel	http://offthesun.net:80/live/Q95xJg/7gkKXe/83330.m3u8	saimo
+GLOBO RPC CURITIBA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451662.m3u8	ramys
+GLOBO RPC FOZ DO IGUACU FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451664.m3u8	ramys
+Globo RPC Foz do Iguaçu	https://live.lixe.net/hls/g3/RPC%20Foz%20do%20Igua%C3%A7u%20TV/index.m3u8	saimo
+Globo RPC Londrina	http://offthesun.net:80/live/Q95xJg/7gkKXe/318230.m3u8	saimo
+Globo RPC Maringa	http://offthesun.net:80/live/Q95xJg/7gkKXe/162704.m3u8	saimo
+GLOBO RPC MARINGA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451666.m3u8	ramys
+GLOBO RPC MARINGÁ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169014.ts	ramys
+GLOBO RPC PARANAVAI FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451668.m3u8	ramys
+Globo RPC Ponta Grossa	https://live.lixe.net/hls/g3/RPC%20Ponta%20Grossa%20TV/index.m3u8	saimo
+Globo RPC TV Curitiba	http://celoricdn.online:80/live/Lucas1234/Lucas1234/38950.m3u8	ramys
+Globo RPC TV Paranavai	http://offthesun.net:80/live/Q95xJg/7gkKXe/162722.m3u8	saimo
+GLOBO RPC TV PONTA GROSSA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451670.m3u8	ramys
+GLOBO SERGIPE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1093702.m3u8	ramys
+GLOBO TV ALAGOAS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451672.m3u8	ramys
+GLOBO TV ALVORADA DO SUL	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169024.ts	ramys
+GLOBO TV ANHANGUERA ANAPOLIS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4597619.m3u8	ramys
+GLOBO TV ANHANGUERA ARAGUAINA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794706.m3u8	ramys
+GLOBO TV ANHANGUERA GOIANIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1794734.m3u8	ramys
+GLOBO TV ANHANGUERA GOIÂNIA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168944.ts	ramys
+GLOBO TV ANHANGUERA GURUPI TOCANTINS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2293450.m3u8	ramys
+GLOBO TV ANHANGUERA ITUMBIARA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4597618.m3u8	ramys
+GLOBO TV ANHANGUERA JATAI	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4597620.m3u8	ramys
+GLOBO TV ANHANGUERA LUZIANIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4597621.m3u8	ramys
+Globo TV Anhanguera Palmas	https://live.lixe.net/hls/g3/TV%20ANHANGUERA%20PALMAS%20TV/index.m3u8	saimo
+GLOBO TV ANHANGUERA PALMAS TOCANTINS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2293449.m3u8	ramys
+GLOBO TV ANHANGUERA PORANGATU	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4597622.m3u8	ramys
+GLOBO TV ASA BRANCA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169026.ts	ramys
+GLOBO TV BELÉM	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168947.ts	ramys
+Globo TV Cabo Branco	https://live.lixe.net/hls/g3/TV%20Cabo%20Branco%20TV/index.m3u8	saimo
+Globo TV Clube Teresina	http://offthesun.net:80/live/Q95xJg/7gkKXe/147728.m3u8	saimo
+GLOBO TV DIARIO FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451677.m3u8	ramys
+Globo TV Diario Mogi das Cruzes	http://offthesun.net:80/live/Q95xJg/7gkKXe/162745.m3u8	saimo
+GLOBO TV FRONTEIRA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451679.m3u8	ramys
+Globo TV Fronteira Presidente Prudente	http://offthesun.net:80/live/Q95xJg/7gkKXe/162672.m3u8	saimo
+Globo TV Gazeta ES Sul	http://offthesun.net:80/live/Q95xJg/7gkKXe/162688.m3u8	saimo
+GLOBO TV GAZETA SUL ES	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451681.m3u8	ramys
+Globo TV Gazeta Vitoria	http://celoricdn.online:80/live/Lucas1234/Lucas1234/39000.m3u8	ramys
+GLOBO TV GAZETA VITORIA ES	http://celoricdn.online:80/live/Lucas1234/Lucas1234/410465.m3u8	ramys
+GLOBO TV GAZETA VITORIA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451683.m3u8	ramys
+GLOBO TV INTEG. ARAXA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451685.m3u8	ramys
+GLOBO TV INTEG. JUIZ DE FORA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451687.m3u8	ramys
+Globo TV Integracao Juiz de Fora	http://offthesun.net:80/live/Q95xJg/7gkKXe/147424.m3u8	saimo
+Globo TV Integracao Uberaba	http://offthesun.net:80/live/Q95xJg/7gkKXe/83401.m3u8	saimo
+Globo TV Integracao Uberlandia	http://offthesun.net:80/live/Q95xJg/7gkKXe/162694.m3u8	saimo
+GLOBO TV INTEGRAÇÃO ARAXÁ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169037.ts	ramys
+Globo TV Liberal Belem	http://celoricdn.online:80/live/Lucas1234/Lucas1234/39014.m3u8	ramys
+Globo TV Liberal Belém	https://live.lixe.net/hls/g3/TV%20Liberal%20Belem%20TV/index.m3u8	saimo
+GLOBO TV MIRANTE BALSAS MARANHAO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144105.m3u8	ramys
+Globo TV Mirante Cocais	http://offthesun.net:80/live/Q95xJg/7gkKXe/162783.m3u8	saimo
+GLOBO TV MIRANTE IMPERATRIZ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169055.ts	ramys
+GLOBO TV MIRANTE SAO LUIS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/993833.m3u8	ramys
+GLOBO TV MIRANTE SÃO LUIS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169056.ts	ramys
+Globo TV Mirante São Luís	http://offthesun.net:80/live/Q95xJg/7gkKXe/147398.m3u8	saimo
+GLOBO TV MORENA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451690.m3u8	ramys
+Globo TV Morena MS	https://live.lixe.net/hls/g3/TV%20Morena%20TV/index.m3u8	saimo
+GLOBO TV NORDESTE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451692.m3u8	ramys
+GLOBO TV OESTE BAHIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1527828.m3u8	ramys
+Globo TV Oeste Barreiras BA	https://live.lixe.net/hls/g3/Globo%20TV%20Oeste%20TV/index.m3u8	saimo
+GLOBO TV PARAIBA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169064.ts	ramys
+GLOBO TV PORTO VELHO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168958.ts	ramys
+Globo TV Rio Sul	http://offthesun.net:80/live/Q95xJg/7gkKXe/162782.m3u8	saimo
+GLOBO TV RIO SUL FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451694.m3u8	ramys
+Globo TV Santa Cruz	http://offthesun.net:80/live/Q95xJg/7gkKXe/284945.m3u8	saimo
+GLOBO TV SANTA CRUZ ITABUNA BAHIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2144111.m3u8	ramys
+Globo TV Sergipe Aracaju	https://live.lixe.net/hls/g3/TV%20Sergipe%20TV/index.m3u8	saimo
+GLOBO TV SERRA MAR FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451696.m3u8	ramys
+Globo TV Subae	http://offthesun.net:80/live/Q95xJg/7gkKXe/162750.m3u8	saimo
+Globo TV Tem Bauru	https://live.lixe.net/hls/g3/TV%20TEM%20BAURU%20TV/index.m3u8	saimo
+GLOBO TV TEM BAURU FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451698.m3u8	ramys
+Globo TV Tem Itapetininga	http://offthesun.net:80/live/Q95xJg/7gkKXe/162676.m3u8	saimo
+Globo TV TEM Sao Jose do Rio Preto	http://celoricdn.online:80/live/Lucas1234/Lucas1234/39061.m3u8	ramys
+Globo TV TEM Sao Jose do Rio Preto FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/39064.m3u8	ramys
+Globo TV Tem Sorocaba	https://live.lixe.net/hls/g3/Globo%20Sorocaba%20TV/index.m3u8	saimo
+GLOBO TV TEM SOROCABA FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451700.m3u8	ramys
+Globo TV Tem São José do Rio Preto	http://offthesun.net:80/live/Q95xJg/7gkKXe/162678.m3u8	saimo
+Globo TV Tribuna Santos	https://live.lixe.net/hls/g3/Globo%20TV%20TRIBUNA%20SANTOS%20TV/index.m3u8	saimo
+GLOBO TV TRIBUNA SANTOS FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451702.m3u8	ramys
+GLOBO TV VANG. S.J. CAMPOS FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451704.m3u8	ramys
+GLOBO TV VANG. TAUBATE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451707.m3u8	ramys
+GLOBO TV VANG. TAUBATE FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451706.m3u8	ramys
+Globo TV Vanguarda S.J dos Campos	http://celoricdn.online:80/live/Lucas1234/Lucas1234/392513.m3u8	ramys
+Globo TV Vanguarda S.J. dos Campos	https://live.lixe.net/hls/g3/TV%20VANGUARDA%20TV/index.m3u8	saimo
+Globo TV Vanguarda Taubate	http://offthesun.net:80/live/Q95xJg/7gkKXe/169522.m3u8	saimo
+Globo TV Verdes Mares	http://celoricdn.online:80/live/Lucas1234/Lucas1234/39088.m3u8	ramys
+GLOBO TV VERDES MARES CARIRI	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169084.ts	ramys
+GLOBO VERDES MARES	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451709.m3u8	ramys
+Globo Verdes Mares Cariri	http://offthesun.net:80/live/Q95xJg/7gkKXe/162743.m3u8	saimo
+GLOBO VERDES MARES FHD (BR2)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/451708.m3u8	ramys
+Gloob FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113210.m3u8	ramys
+Gloobinho	https://live.lixe.net/hls/g3/GLOOBINHO%20TV/index.m3u8	saimo
+GLOOBINHO FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/442396.m3u8	ramys
+Golf Channel	https://live.lixe.net/hls/g3/Golf%20Channel%20TV/index.m3u8	saimo
+HBO 2 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113181.m3u8	ramys
+HBO FAMILY FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113183.m3u8	ramys
+HBO FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113180.m3u8	ramys
+HBO MAX 05	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474084.ts	ramys
+HBO MAX 06	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474085.ts	ramys
+HBO MAX 08	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474069.ts	ramys
+HBO MAX 09	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474070.ts	ramys
+HBO MAX 10	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474072.ts	ramys
+HBO MAX 11	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474073.ts	ramys
+HBO MAX 12	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474074.ts	ramys
+HBO MAX 13	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474075.ts	ramys
+HBO MAX 14	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474076.ts	ramys
+HBO MAX 15	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474077.ts	ramys
+HBO MAX 16	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474078.ts	ramys
+HBO MAX 17	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474079.ts	ramys
+HBO MAX 18	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2474080.ts	ramys
+HBO MUNDI FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113185.m3u8	ramys
+HBO PLUS FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113182.m3u8	ramys
+HBO POP FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113187.m3u8	ramys
+HBO SIGNATURE FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113184.m3u8	ramys
+HBO XTREME FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113186.m3u8	ramys
+History (Brazil)	http://45.177.114.114/HISTORY/index.m3u8	iptv-org
+History 2 Latin America Brazil	http://45.177.114.114/HISTORY_2/index.m3u8	iptv-org
+History FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113169.m3u8	ramys
+HTO Filmes	https://cdn-5.nxplay.com.br/HTO_FILMES/tracks-v1a1/mono.m3u8	saimo
+IMPD TV	https://live.lixe.net/hls/g3/IMPD%20TV%20TV/index.m3u8	saimo
+Investigação Discovery	http://celoricdn.online:80/live/Lucas1234/Lucas1234/17651.m3u8	ramys
+Investigação Discovery FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113175.m3u8	ramys
+Jornada nas Estrelas: Deep Space Nine	https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8	iptv-org
+LA: AXN	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583858.m3u8	ramys
+LA: Boomerang	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583859.m3u8	ramys
+LA: Cableonda Sports	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583878.m3u8	ramys
+LA: Cartoon Network	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583861.m3u8	ramys
+LA: Cinema Dinamita	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583880.m3u8	ramys
+LA: Discovery Channel	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583865.m3u8	ramys
+LA: Discovery KIDS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583866.m3u8	ramys
+LA: Discovery Science.	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583882.m3u8	ramys
+LA: Discovery Turbo	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583867.m3u8	ramys
+LA: Disney JR	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583869.m3u8	ramys
+LA: HBO	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583872.m3u8	ramys
+LA: HBO 2	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583873.m3u8	ramys
+LA: HBO Family	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583874.m3u8	ramys
+LA: HBO PLUS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583875.m3u8	ramys
+Max	https://live.lixe.net/hls/g3/HBO%20MAX%20HD%20TV/index.m3u8	saimo
+MAX 04	https://live.lixe.net/hls/g3/HBO%20MAX%204%20HD%20TV/index.m3u8	saimo
+MAX 05	https://live.lixe.net/hls/g3/HBO%20MAX%205%20HD%20TV/index.m3u8	saimo
+MBC Brasil TV	https://play.mbcbrasil.tv.br/playlist.m3u8	iptv-com
+MCM Pop	http://176.65.153.78:8201/play/a070/index.m3u8	iptv-org
+Megapix FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113159.m3u8	ramys
+MKK Web TV (720p)	https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8	iptv-org
+Modo Viagem	https://live.lixe.net/hls/g3/Modo%20Viagem%20HD%2B%20TV/index.m3u8	saimo
+MTV Are you the One?	https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8	iptv-org
+MTV Biggest Pop BR	https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8	iptv-org
+MTV Catfish BR	https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8	iptv-org
+MTV Classic BR	https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8	iptv-org
+MTV Com o Ex	https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8	iptv-org
+MTV Dating	https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8	iptv-org
+MTV Drag	https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8	iptv-org
+MTV Jovens e Maes	https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8	iptv-org
+MTV Pluto TV BR	https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8	iptv-org
+MTV Reality	https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8	iptv-org
+MTV Rocks	https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8	iptv-org
+MTV Shore	https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8	iptv-org
+NatureTime BR	https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8	iptv-org
+NBA TV	https://live.lixe.net/hls/g3/NBA%20TV/index.m3u8	saimo
+Netflix Eventos 2026	https://live.lixe.net/hls/g3/NETFLIX%20Eventos%202026%20TV/index.m3u8	saimo
+NETFLIX LUTAS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/591951.ts	ramys
+NEWS 12 - Bronx	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583436.m3u8	ramys
+NEWS 12 NEW Jersey	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583438.m3u8	ramys
+Nick Jr. Club (United States) BR	https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8	iptv-org
+Nickelodeon Classico	https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8	iptv-org
+Nickelodeon Teen	https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8	iptv-org
+Nickelodeon Toons	https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8	iptv-org
+NOSSO FUTEBOL 01	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/227505.ts	ramys
+O Reino Infantil	https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8	iptv-org
+Oggy e as Baratas Tontas	https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8	iptv-org
+PALMEIRAS X CORITIBA 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91906.ts	ramys
+PALMEIRAS X CORITIBA 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91905.ts	ramys
+PALMEIRAS X GRÊMIO 01 ÁS: 16:00	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1164528.ts	ramys
+PALMEIRAS X GRÊMIO 02 ÁS: 16:00	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1140855.ts	ramys
+PALMEIRAS X MAMELODI SUNDOWNS 01 02 ÁS: 14:00	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/3086191.ts	ramys
+PALMEIRAS X MAMELODI SUNDOWNS 01 ÁS: 14:00	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/3086192.ts	ramys
+Paramount+ (Jogo 1)	https://live.lixe.net/hls/g3/Paramount%2B%201%20TV/index.m3u8	saimo
+Paramount+ 03	https://live.lixe.net/hls/g3/Paramount%2B%203%20TV/index.m3u8	saimo
+Paramount+ 05	https://live.lixe.net/hls/g3/Paramount%2B%205%20TV/index.m3u8	saimo
+Pluto TV Aliens	https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8	iptv-org
+Pluto TV Animais	https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8	iptv-org
+Pluto TV Anime	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1378713.m3u8	ramys
+Pluto TV Anime Acao	https://jmp2.uk/plu-604b79c558393100078faeef.m3u8	iptv-org
+Pluto TV Anime BR	https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8	iptv-org
+Pluto TV Bang Bang	https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8	iptv-org
+Pluto TV Canal UOL	https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8	iptv-org
+Pluto TV Cine Classicos	https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8	iptv-org
+Pluto TV Cine Comedia (United States) BR	https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8	iptv-org
+Pluto TV Cine Comedia Romantica	https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8	iptv-org
+Pluto TV Cine Crime	https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8	iptv-org
+Pluto TV Cine Drama	https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8	iptv-org
+Pluto TV Cine Familia	https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8	iptv-org
+Pluto TV Cine Inspiracao	https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8	iptv-org
+Pluto TV Cine Romance	https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8	iptv-org
+Pluto TV Cine Sucessos	https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8	iptv-org
+Pluto TV Cozinha	https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8	iptv-org
+Pluto TV Desenhos Classicos	https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8	iptv-org
+Pluto TV Esportes	https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8	iptv-org
+Pluto TV Ficcao Cientifica	https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8	iptv-org
+Pluto TV Filmes Acao	https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8	iptv-org
+Pluto TV Filmes Aventura	https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8	iptv-org
+Pluto TV Filmes de Luta	https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8	iptv-org
+Pluto TV Filmes Nacionais	https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8	iptv-org
+Pluto TV Historia (United States)	https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8	iptv-org
+Pluto TV Investigacao	https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8	iptv-org
+Pluto TV Junior	https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8	iptv-org
+Pluto TV KFOOD	https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8	iptv-org
+Pluto TV Kids	https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8	iptv-org
+Pluto TV Kids Club	https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8	iptv-org
+Pluto TV Misterios	https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8	iptv-org
+Pluto TV Natureza	https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8	iptv-org
+Pluto TV Negocio Fechado	https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8	iptv-org
+Pluto TV Netmovies	https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8	iptv-org
+Pluto TV Novelas BR	https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8	iptv-org
+Pluto TV Paisagens por Stingray	https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8	iptv-org
+Pluto TV Policial	https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8	iptv-org
+Pluto TV Record News	https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8	iptv-org
+Pluto TV Retro	https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8	iptv-org
+Pluto TV Series Acao	https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8	iptv-org
+Pluto TV Series Comedia	https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8	iptv-org
+Pluto TV Series Criminais	https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8	iptv-org
+Pluto TV Series Drama	https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8	iptv-org
+Pluto TV Series Novelescas	https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8	iptv-org
+Pluto TV Series Sci-Fi	https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8	iptv-org
+Pluto TV Shows por Stingray	https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8	iptv-org
+Pluto TV Terror Trash	https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8	iptv-org
+Pluto TV Turbo	https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8	iptv-org
+Pluto TV Viagens	https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8	iptv-org
+Pluto TV Vida Real	https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8	iptv-org
+Premiere 2 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113130.m3u8	ramys
+Premiere 3 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113131.m3u8	ramys
+Premiere 4 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113132.m3u8	ramys
+Premiere 5 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113133.m3u8	ramys
+Premiere 6 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113134.m3u8	ramys
+Premiere 7	https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/joij38hkop/out/v1/c920c9b42af24588a253530ed2cbd6eb/cenc.mpd	saimo
+Premiere 7 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113135.m3u8	ramys
+Premiere 8	https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/2s8gkqz2id/out/v1/41da2546a9a34238b8615d3beb4ee600/cenc.mpd	saimo
+PREMIERE 8 FHD MOSAICO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/30063.ts	ramys
+Premiere Clubes FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113129.m3u8	ramys
+Prime Box Brazil	https://live.lixe.net/hls/g3/Prime%20Box%20Brazil%20HD%20TV/index.m3u8	saimo
+RADIO Band News FM	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594660.ts	ramys
+RADIO Funk	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594638.ts	ramys
+RADIO Pagode	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594639.ts	ramys
+RADIO Sertanejo	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594642.ts	ramys
+RADIO Sertanejo RomÃ¢ntico	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594643.ts	ramys
+RB BRAGANTINO X FLUMINENSE 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/161325.ts	ramys
+RB BRAGANTINO X FLUMINENSE 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/161324.ts	ramys
+RCTV Brasil	https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8	iptv-org
+Record BA Itapoan	https://live.lixe.net/hls/g3/RECORD%20BAHIA%20TV/index.m3u8	saimo
+Record Bauru	http://offthesun.net:80/live/Q95xJg/7gkKXe/351571.m3u8	saimo
+Record Belém	http://offthesun.net:80/live/Q95xJg/7gkKXe/83469.m3u8	saimo
+Record Cabralia	http://offthesun.net:80/live/Q95xJg/7gkKXe/147669.m3u8	saimo
+Record Campinas	https://live.lixe.net/hls/g3/Record%20Campinas%20TV/index.m3u8	saimo
+Record Campos Dos Goytacazes	http://offthesun.net:80/live/Q95xJg/7gkKXe/351573.m3u8	saimo
+Record Curitiba	https://live.lixe.net/hls/g3/RECORD%20TV%20RIC%20HD%20TV/index.m3u8	saimo
+Record ES	http://offthesun.net:80/live/Q95xJg/7gkKXe/351589.m3u8	saimo
+Record Florianópolis	http://offthesun.net:80/live/Q95xJg/7gkKXe/351577.m3u8	saimo
+Record Interior SP	http://offthesun.net:80/live/Q95xJg/7gkKXe/162670.m3u8	saimo
+Record Itapoan	http://celoricdn.online:80/live/Lucas1234/Lucas1234/5596995.m3u8	ramys
+Record Manaus	https://live.lixe.net/hls/g3/RECORD%20MANAUS%20TV/index.m3u8	saimo
+RECORD NEWS FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113208.m3u8	ramys
+Record Paranaíba de Uberlândia	http://offthesun.net:80/live/Q95xJg/7gkKXe/247611.m3u8	saimo
+Record Recife	https://live.lixe.net/hls/g3/TV%20Guararapes%20HD%20TV/index.m3u8	saimo
+Record Ribeirão Preto	http://offthesun.net:80/live/Q95xJg/7gkKXe/351585.m3u8	saimo
+RECORD RICTV MARINGA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1844589.m3u8	ramys
+Record Rio Preto	http://offthesun.net:80/live/Q95xJg/7gkKXe/162666.m3u8	saimo
+Record RS	https://live.lixe.net/hls/g3/Record%20TV%20RS%20TV/index.m3u8	saimo
+Record Santos e Vale	http://offthesun.net:80/live/Q95xJg/7gkKXe/351587.m3u8	saimo
+RECORD SERGIPE	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1110139.m3u8	ramys
+Record SIC TV Rondônia	http://offthesun.net:80/live/Q95xJg/7gkKXe/162763.m3u8	saimo
+Record TV Atalaia	https://live.lixe.net/hls/g3/Record%20TV%20Atalaia%20TV/index.m3u8	saimo
+RECORD TV CIDADE CEARA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2178686.m3u8	ramys
+Record TV Cidade Ceará	https://live.lixe.net/hls/g3/Record%20TV%20Cidade%20Fortaleza%20HD%20TV/index.m3u8	saimo
+RECORD TV CORREIO JOAO PESSOA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828847.m3u8	ramys
+Record TV MT	http://offthesun.net:80/live/Q95xJg/7gkKXe/83496.m3u8	saimo
+Record TV Tropical RN	https://live.lixe.net/hls/g3/TV%20TROPICAL%20HD%20TV/index.m3u8	saimo
+RecordTV Interior SP	http://200.77.176.130:8000/udp/224.0.0.4:49152	iptv-org
+Rede CNT Salvador	http://168.205.87.198:8555/live/1368/123456/150.m3u8	iptv-org
+Rede Globo	https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq	iptv-org
+Rede Gospel	https://live.lixe.net/hls/g3/TV%20Rede%20Gospel%20TV/index.m3u8	saimo
+Rede Super	https://live.lixe.net/hls/g3/Rede%20Super%20TV/index.m3u8	saimo
+REMO X CORINTHIANS 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/3086189.ts	ramys
+REMO X CORINTHIANS 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/3086190.ts	ramys
+Rádio carioca futebol RJ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594808.ts	ramys
+Rádio Ourem News	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594682.ts	ramys
+Rádio Play Hits MG	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594792.ts	ramys
+SBT Amazonas	http://offthesun.net:80/live/Q95xJg/7gkKXe/289012.m3u8	saimo
+SBT Brasília	http://offthesun.net:80/live/Q95xJg/7gkKXe/165431.m3u8	saimo
+SBT Campinas	https://live.lixe.net/hls/g3/SBT%20Campinas%20TV/index.m3u8	saimo
+SBT Cuiaba (818p)	https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8	iptv-org
+SBT Interior	https://live.lixe.net/hls/g3/SBT%20Interior%20TV/index.m3u8	saimo
+SBT JANGADEIRO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/595274.ts	ramys
+SBT JORNAL (PE)	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108555.m3u8	ramys
+SBT Kids (1080p)	https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8	iptv-org
+SBT NEWS FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4601171.m3u8	ramys
+SBT Norte	https://live.lixe.net/hls/g3/SBT%20TV%20NORTE%20TV/index.m3u8	saimo
+SBT Pará	https://live.lixe.net/hls/g3/SBT%20BELEM%20TV/index.m3u8	saimo
+SBT Piaui	http://offthesun.net:80/live/Q95xJg/7gkKXe/289011.m3u8	saimo
+SBT PR	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108564.m3u8	ramys
+SBT Rede Massa	http://offthesun.net:80/live/Q95xJg/7gkKXe/162848.m3u8	saimo
+SBT Riberão Preto	http://offthesun.net:80/live/Q95xJg/7gkKXe/289004.m3u8	saimo
+SBT RN	https://live.lixe.net/hls/g3/TV%20PONTA%20NEGRA%20HD%20TV/index.m3u8	saimo
+SBT Rondonopolis	https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8	iptv-org
+SBT RS	https://live.lixe.net/hls/g3/SBT%20RS%20TV/index.m3u8	saimo
+SBT SCC	http://offthesun.net:80/live/Q95xJg/7gkKXe/289003.m3u8	saimo
+SBT Serra Dourada	https://live.lixe.net/hls/g3/TV%20SERRA%20DOURADA%20HD%20TV/index.m3u8	saimo
+SBT São Luis Maranhão	http://offthesun.net:80/live/Q95xJg/7gkKXe/289007.m3u8	saimo
+SBT TV ALTEROSA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108548.m3u8	ramys
+SBT TV Alterosa Leste	https://live.lixe.net/hls/g3/SBT%20TV%20Alterosa%20Leste%20TV/index.m3u8	saimo
+SBT TV Alterosa MG	https://live.lixe.net/hls/g3/TV%20ALTEROSA%20INTERIOR%20TV/index.m3u8	saimo
+SBT TV BRASILIA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108550.m3u8	ramys
+SBT TV CAMPINAS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108546.m3u8	ramys
+SBT TV Difusora Caxias	http://offthesun.net:80/live/Q95xJg/7gkKXe/289009.m3u8	saimo
+SBT TV HD PIAUI	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109281.m3u8	ramys
+SBT TV HD RN	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109283.m3u8	ramys
+SBT TV Jangadeiro Ceará	https://live.lixe.net/hls/g3/TV%20JANGADEIRO%20HD%20TV/index.m3u8	saimo
+SBT TV Jornal Recife	https://live.lixe.net/hls/g3/SBT%20TV%20Jornal%20TV/index.m3u8	saimo
+SBT TV Ponta Verde Alagoas	https://live.lixe.net/hls/g3/SBT%20Ponta%20Verde%20TV/index.m3u8	saimo
+SBT TV RBS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108559.m3u8	ramys
+SBT TV RJ	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108545.m3u8	ramys
+SBT TV RS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108549.m3u8	ramys
+SBT TV SERRA DOURADA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108551.m3u8	ramys
+SBT TV SP	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108544.m3u8	ramys
+SBT TV TAMBAU PARAIBA	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1828846.m3u8	ramys
+SBT VTV CAMPINAS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1108543.m3u8	ramys
+SBT Ⓨ	https://www.youtube.com/watch?v=ABVQXgr2LW4	freetv
+SBT+ Novelas	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295671.m3u8	ramys
+SBT+ Silvio Santos	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295675.m3u8	ramys
+SBT+ Tvzyn	http://celoricdn.online:80/live/Lucas1234/Lucas1234/2295676.m3u8	ramys
+Sertao TV	http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8	iptv-org
+Show do Milhao (1080p)	https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8	iptv-org
+SIC Noticias (1080p)	https://sicnot.live.impresa.pt/sicnot.m3u8	int-Portugal
+Smithsonian Channel Pluto TV	https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8	iptv-org
+Sony Channel FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113161.m3u8	ramys
+Sony Movies (Brazil)	http://45.177.114.115/SONY_MOVIES/index.m3u8	iptv-org
+SP: USA: Bally Sports Kansas CITY	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583332.m3u8	ramys
+SP: USA: Bally Sports NEW Orleans PLUS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583333.m3u8	ramys
+Space FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113164.m3u8	ramys
+Sport TV 1	https://live.lixe.net/hls/g3/Sport%20TV%201%20TV/index.m3u8	saimo
+Sport TV 2	https://live.lixe.net/hls/g3/Sport%20TV%202%20TV/index.m3u8	saimo
+Sport TV 4	https://live.lixe.net/hls/g3/Sport%20TV%204%20TV/index.m3u8	saimo
+Sport TV 5	https://live.lixe.net/hls/g3/Sport%20TV%205%20TV/index.m3u8	saimo
+Sport TV 6	https://live.lixe.net/hls/g3/Sport%20TV%206%20TV/index.m3u8	saimo
+Sport TV+	https://live.lixe.net/hls/g3/Sport%20TV%2B%20TV/index.m3u8	saimo
+SporTV 2 FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113143.m3u8	ramys
+SPORTV 4	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/570369.ts	ramys
+SporTV FHD H265	http://celoricdn.online:80/live/Lucas1234/Lucas1234/663353.m3u8	ramys
+SportyNet 1	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109256.m3u8	ramys
+SportyNet 2	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109257.m3u8	ramys
+SportyNet 3	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109258.m3u8	ramys
+SportyNet 4	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1109259.m3u8	ramys
+Telecine Action FHD H265	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113188.m3u8	ramys
+Telecine Cult FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113189.m3u8	ramys
+Telecine Fun FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113190.m3u8	ramys
+Telecine Pipoca FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113191.m3u8	ramys
+Telecine Premium FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113192.m3u8	ramys
+Telecine Touch FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113193.m3u8	ramys
+Terra Viva	https://live.lixe.net/hls/g3/Terra%20Viva%20TV/index.m3u8	saimo
+The Pet Collective Brazil	https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8	iptv-org
+TikTok Radio Brasil	https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529	iptv-org
+TNT FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113149.m3u8	ramys
+TNT Novelas FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113163.m3u8	ramys
+TNT Series	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1107728.m3u8	ramys
+TNT Series FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113162.m3u8	ramys
+TNT Sports 2	https://live.lixe.net/hls/g3/TNT%20SPORTS%202%20TV/index.m3u8	saimo
+TNT Sports 3	https://live.lixe.net/hls/g3/TNT%20SPORTS%203%20TV/index.m3u8	saimo
+TNT Sports 4	https://live.lixe.net/hls/g3/TNT%20SPORTS%204%20TV/index.m3u8	saimo
+Tooncast FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113227.m3u8	ramys
+TOP MUSICAL WEB RADIO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594681.ts	ramys
+TOP RADIO SERTANEJO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/594832.ts	ramys
+Turma da Monica	https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8	iptv-org
+TV 3 Curitiba	https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8	iptv-org
+TV Arapuan	https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8	iptv-org
+TV Bahia	http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8	iptv-org
+TV Birigui (640p)	https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8	iptv-org
+TV Cine Action	https://live.lixe.net/hls/g3/TV%20CINE%20ACTION%20TV/index.m3u8	saimo
+TV Cine Edition	https://live.lixe.net/hls/g3/TV%20Cine%20EDITION%20TV/index.m3u8	saimo
+TV Cine Emotion	https://live.lixe.net/hls/g3/TV%20Cine%20EMOTION%20TV/index.m3u8	saimo
+TV Cine Top	https://live.lixe.net/hls/g3/TV%20Cine%20top%20TV/index.m3u8	saimo
+TV Climatempo	https://live.lixe.net/hls/g3/TV%20Climatempo%20TV/index.m3u8	saimo
+TV Clube Web	https://live.lixe.net/hls/g3/Tv%20Clube%20Web%20TV/index.m3u8	saimo
+TV Destak	http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8	iptv-org
+TV Diario Macapa (1080p)	https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8	iptv-org
+TV Digital Birigui (640p)	http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8	iptv-org
+TV Empire	https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8	iptv-org
+TV Encontro das Aguas	https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8	iptv-org
+TV Evangelizar	https://live.lixe.net/hls/g3/TV%20EVANGELIZAR%20TV/index.m3u8	saimo
+TV PAMPA RS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1783958.m3u8	ramys
+TV Ra Tim Bum	http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8	iptv-org
+TV Ra Tim Bum FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113216.m3u8	ramys
+TV Rá Tim Bum!	http://celoricdn.online:80/live/Lucas1234/Lucas1234/17550.m3u8	ramys
+TV5Monde Info	http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0	int-França
+TVE	https://live.lixe.net/hls/g3/TVE%20TV/index.m3u8	saimo
+TVE Bahia	https://live.lixe.net/hls/g3/TVE%20Bahia%20HD%20TV/index.m3u8	saimo
+TVMatic Comedy	http://cdn.tvmatic.net/comedy.m3u8	iptv-org
+TVMatic Fight	http://cdn.tvmatic.net/fight.m3u8	iptv-org
+UFC FIGHT 01	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/2403505.ts	ramys
+UFC Fight Pass	https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%20TV/index.m3u8	saimo
+UFC Fight Pass 2	https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%202%20TV/index.m3u8	saimo
+UFC FIGHT PASS 3	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1738973.m3u8	ramys
+USA Network	https://live.lixe.net/hls/g3/USA%20Network%20TV/index.m3u8	saimo
+USA | FOX Sports 1	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583388.m3u8	ramys
+USA: CBS NEWS Boston	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583338.m3u8	ramys
+USA: CBS NEWS NEW YORK	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583339.m3u8	ramys
+USA: CBS Sports Network	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583341.m3u8	ramys
+USA: MTV	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583722.m3u8	ramys
+USA: NBC NEWS NOW	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583587.m3u8	ramys
+USA: Starz Cinema EAST	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583301.m3u8	ramys
+USA: Starz Kids&family EAST	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583305.m3u8	ramys
+USA: Universal KIDS	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583554.m3u8	ramys
+VASCO X VITÓRIA 01 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/3086193.ts	ramys
+VASCO X VITÓRIA 02 ÁS: 21:30	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/3086194.ts	ramys
+VRT Channel	https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8	iptv-org
+Warner FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/113150.m3u8	ramys
+Woohoo	https://live.lixe.net/hls/g3/Woohoo%20TV/index.m3u8	saimo
+Xsports FHD [H265]	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4598426.m3u8	ramys
+XXX +18: OnlyFans: Gracewearslace	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4621876.m3u8	ramys
+XXX +18: Tequileiras do Funk	http://celoricdn.online:80/live/Lucas1234/Lucas1234/4621905.m3u8	ramys
+|US| Cinemax Actionmax	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583742.m3u8	ramys
+||usa|| NBC GOLF	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583412.m3u8	ramys
+⏱️ 17:45 ⚽ Sporting CP x Estoril	http://celoricdn.online:80/live/Lucas1234/Lucas1234/5620414.m3u8	ramys
+⭐⭐ ⭐ NEWS ⭐ ⭐⭐	http://celoricdn.online:80/live/Lucas1234/Lucas1234/1583559.m3u8	ramys
+
+# SUSPEITOS (falharam 1 rodada -> mantidos; saem se falharem de novo)
+24H Dragon Ball Z	https://live.lixe.net/hls/g3/Dragon%20Ball%20Z%20TV/index.m3u8	saimo
+Band SP	https://live.lixe.net/hls/g3/BAND%20HDTV%20UHD%20TV/index.m3u8	saimo
+Canal do Boi	https://hls.redecanaisby.cv:8443/live/1798063536/J-TKfCsPuc5NOH5VUJhz8w/canal-do-boi/live.m3u8	saimo
+CARTOON NETWOORK FHD	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/125439.ts	ramys
+CNN Brasil	https://live.lixe.net/hls/g3/CNN%20BRASIL%20UHD%20TV/index.m3u8	saimo
+Combate	https://live.lixe.net/hls/g3/COMBATE%20UHD%20TV/index.m3u8	saimo
+Curta	https://live.lixe.net/hls/g3/Curta%20HD%20TV/index.m3u8	saimo
+DISCOVERY TLC FHD	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91400.ts	ramys
+Discovery World Brazil (720p)	http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8	iptv-org
+GLOBO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/118263.ts	ramys
+Globo AM	https://live.lixe.net/hls/g3/Globo%20Rede%20Amaz%C3%B4nica%20Manaus%20TV/index.m3u8	saimo
+GLOBO AMAZÔNICA RIO BRANCO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168930.ts	ramys
+GLOBO BOA VISTA RORAIMA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168931.ts	ramys
+Globo CE	https://live.lixe.net/hls/g3/Globo%20TV%20Verdes%20Mares%20Fortaleza%20HD%20TV/index.m3u8	saimo
+Globo DF	https://live.lixe.net/hls/g3/GLOBO%20Brasilia%20TV/index.m3u8	saimo
+GLOBO DIVINÓPOLIS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168969.ts	ramys
+GLOBO INTER CABUGI	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168975.ts	ramys
+GLOBO NACIONAL	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168984.ts	ramys
+GLOBO NORDESTE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168941.ts	ramys
+GLOBO NSC CENTRO OESTE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168986.ts	ramys
+GLOBO RJ INTER TV ALTO LITORAL	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168923.ts	ramys
+GLOBO RJ INTERIOR	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168924.ts	ramys
+GLOBO RPC GUARAPUAVA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169012.ts	ramys
+GLOBO RPC PARANAVAÍ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169016.ts	ramys
+GLOBO TAPAJÓS SANTARÉM	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169023.ts	ramys
+GLOBO TV ANHANGUERA TOCANTINS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169025.ts	ramys
+GLOBO TV BAHIA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169027.ts	ramys
+GLOBO TV BRASÍLIA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1168949.ts	ramys
+GLOBO TV DIÁRIO MOGI DAS CRUZES	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169033.ts	ramys
+GLOBO TV INTEGRAÇÃO UBERLANDIA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169043.ts	ramys
+GLOBO TV LIBERAL PARAUABEBAS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169050.ts	ramys
+GLOBO TV LIBERAL REDENÇÃO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169051.ts	ramys
+GLOBO TV MIRANTE BALSAS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169052.ts	ramys
+GLOBO TV MORENA PONTAPORÃ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169061.ts	ramys
+GLOBO TV OESTE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169063.ts	ramys
+GLOBO TV RBS BAGÉ	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169066.ts	ramys
+GLOBO TV RECIFE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169067.ts	ramys
+GLOBO TV SUDOESTE	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169075.ts	ramys
+GLOBO TV SÃO FRANCISCO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169076.ts	ramys
+GLOBO TV VANGUARDA SJC	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169081.ts	ramys
+GLOBO TV VILHENA	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169088.ts	ramys
+Globoplay Novelas	https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ds9ertnhrl/out/v1/cb791b7362754ba1b87d9474ccd95fa3/cenc.mpd	saimo
+Gloob	https://live.lixe.net/hls/g3/GLOOB%20HD%20TV/index.m3u8	saimo
+GNT	https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/h9c8z9m1dq/out/v1/9b1b1aa15b4f471ea19674290554499e/cenc.mpd	saimo
+ID - INVESTIGAÇÃO DISCOVERY FHD	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/91403.ts	ramys
+JOVEM PAN	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/167984.ts	ramys
+MAX 02	https://live.lixe.net/hls/g3/HBO%20MAX%202%20HD%20TV/index.m3u8	saimo
+Multishow	https://live.lixe.net/hls/g3/MULTISHOW%20UHD%20TV/index.m3u8	saimo
+N Sports	https://eitvplay.appmembers.com.br/event190/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ	saimo
+NOVELAS GLOBOPLAY	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9215.ts	ramys
+OFF	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/8996.ts	ramys
+RECORD GOIAS	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/106096.ts	ramys
+Record MG	https://live.lixe.net/hls/g3/RECORD%20BH%20TV/index.m3u8	saimo
+RECORD TROPICAL	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/225833.ts	ramys
+RecordTV Sao Paulo	https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8	iptv-org
+RedeTV!	https://live.lixe.net/hls/g3/Rede%20TV!%20UHD%20TV/index.m3u8	saimo
+RT	http://212.5.144.156:8080/rt/index.m3u8	int-Rússia
+SBT SP	https://live.lixe.net/hls/g3/SBT%20UHD%20TV/index.m3u8	saimo
+Studio Universal Latin America Brazil	http://187.102.210.46/universo/index.m3u8	iptv-org
+TNT Latin America Brazil (720p)	http://15.204.246.24:8080/TNTHD/index.m3u8	iptv-org
+TV Brasil Oeste	https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8	iptv-org
+TV Novo Tempo	https://live.lixe.net/hls/g3/Novo%20Tempo%20TV/index.m3u8	saimo
+TV Rá Tim Bum	https://eitvplay.appmembers.com.br/event47/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ	saimo
+TV TEM BAURU	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169092.ts	ramys
+X Sports	https://live.lixe.net/hls/g2/VIVO%209%20TV/index.m3u8	saimo
+ZOOMOO	http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/9230.ts	ramys
